@@ -1,0 +1,61 @@
+[
+ [
+  {
+   "run_id": "s4-F-b50-smart-source-s3919008099",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3919008099,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b200-smart-source-s3919008099",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3919008099,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b800-smart-source-s3919008099",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3919008099,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  }
+ ]
+]

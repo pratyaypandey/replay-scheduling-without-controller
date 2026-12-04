@@ -1,0 +1,60 @@
+{
+  "target_per_task": 120000,
+  "schedules": {
+    "cosine": {
+      "influence_share": "529/1250",
+      "influence_share_decimal": 0.4232,
+      "cap": "3/5",
+      "cap_raised": false,
+      "count_interval": [
+        0.423194397611069,
+        0.423201049959586
+      ],
+      "default_budget_per_task": 80431
+    },
+    "constant": {
+      "influence_share": "124829/250000",
+      "influence_share_decimal": 0.499316,
+      "cap": "3/5",
+      "cap_raised": false,
+      "count_interval": [
+        0.4993157937802,
+        0.499319985439034
+      ],
+      "default_budget_per_task": 48375
+    },
+    "step": {
+      "influence_share": "4083/10000",
+      "influence_share_decimal": 0.4083,
+      "cap": "3/5",
+      "cap_raised": false,
+      "count_interval": [
+        0.408298189724358,
+        0.408306150969651
+      ],
+      "default_budget_per_task": 93685
+    },
+    "warmup_cosine": {
+      "influence_share": "213057/500000",
+      "influence_share_decimal": 0.426114,
+      "cap": "3/5",
+      "cap_raised": false,
+      "count_interval": [
+        0.42611345508129,
+        0.426119981956934
+      ],
+      "default_budget_per_task": 79019
+    },
+    "reversed_cosine": {
+      "influence_share": "42663/100000",
+      "influence_share_decimal": 0.42663,
+      "cap": "3/5",
+      "cap_raised": false,
+      "count_interval": [
+        0.426629201852115,
+        0.426635742517075
+      ],
+      "default_budget_per_task": 79135
+    }
+  }
+}

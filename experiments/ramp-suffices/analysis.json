@@ -1,0 +1,2417 @@
+{
+ "summaries_dir": "<research-repo>/results/ramp-suffices/summaries",
+ "n_runs": 298,
+ "wave1_gate": {
+  "rows": [
+   {
+    "benchmark": "cifar100",
+    "method": "smart",
+    "ours": 54.449000000000005,
+    "n": 3,
+    "published": 64.58,
+    "gap": -10.130999999999993,
+    "verdict": "FAIL",
+    "run_ids": [
+     "cifar100-t5-lim-th0-smart-s1548469598-p1",
+     "cifar100-t5-lim-th0-smart-s4117124958-p1",
+     "cifar100-t5-lim-th0-smart-s3031821267-p1"
+    ],
+    "missing": []
+   },
+   {
+    "benchmark": "cifar100",
+    "method": "ramp",
+    "ours": 55.12855555555556,
+    "n": 3,
+    "published": 63.84,
+    "gap": -8.711444444444446,
+    "verdict": "FAIL",
+    "run_ids": [
+     "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+     "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+     "cifar100-t5-lim-th0-ramp-s3031821267-p1"
+    ],
+    "missing": []
+   },
+   {
+    "benchmark": "cifar100",
+    "method": "union",
+    "ours": 46.05544444444445,
+    "n": 3,
+    "published": 62.3,
+    "gap": -16.24455555555555,
+    "verdict": "FAIL",
+    "run_ids": [
+     "cifar100-t5-lim-th0-union-s1548469598-p1",
+     "cifar100-t5-lim-th0-union-s4117124958-p1",
+     "cifar100-t5-lim-th0-union-s3031821267-p1"
+    ],
+    "missing": []
+   },
+   {
+    "benchmark": "rmnist",
+    "method": "smart",
+    "ours": 93.0791888888889,
+    "n": 3,
+    "published": 89.87,
+    "gap": 3.209188888888889,
+    "verdict": "FAIL",
+    "run_ids": [
+     "rmnist-t5-lim-th0-smart-s1548469598-p1",
+     "rmnist-t5-lim-th0-smart-s4117124958-p1",
+     "rmnist-t5-lim-th0-smart-s3031821267-p1"
+    ],
+    "missing": []
+   },
+   {
+    "benchmark": "rmnist",
+    "method": "ramp",
+    "ours": 93.52612222222223,
+    "n": 3,
+    "published": 89.66,
+    "gap": 3.8661222222222307,
+    "verdict": "FAIL",
+    "run_ids": [
+     "rmnist-t5-lim-th0-ramp-s1548469598-p1",
+     "rmnist-t5-lim-th0-ramp-s4117124958-p1",
+     "rmnist-t5-lim-th0-ramp-s3031821267-p1"
+    ],
+    "missing": []
+   },
+   {
+    "benchmark": "rmnist",
+    "method": "union",
+    "ours": 92.99177777777777,
+    "n": 3,
+    "published": 88.32,
+    "gap": 4.671777777777777,
+    "verdict": "FAIL",
+    "run_ids": [
+     "rmnist-t5-lim-th0-union-s1548469598-p1",
+     "rmnist-t5-lim-th0-union-s4117124958-p1",
+     "rmnist-t5-lim-th0-union-s3031821267-p1"
+    ],
+    "missing": []
+   }
+  ],
+  "all_pass": false
+ },
+ "tiny_vs_published": [
+  {
+   "cell": "tiny-t10-lim-th0",
+   "method": "smart",
+   "ours": 27.35278333333333,
+   "n": 5,
+   "published": 42.37,
+   "gap": -15.017216666666666,
+   "run_ids": [
+    "tiny-t10-lim-th0-smart-s1548469598-p1",
+    "tiny-t10-lim-th0-smart-s4117124958-p1",
+    "tiny-t10-lim-th0-smart-s3031821267-p1",
+    "tiny-t10-lim-th0-smart-s132157976-p1",
+    "tiny-t10-lim-th0-smart-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "method": "ramp",
+   "ours": 31.30347380952381,
+   "n": 5,
+   "published": 43.09,
+   "gap": -11.786526190476195,
+   "run_ids": [
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s132157976-p1",
+    "tiny-t10-lim-th0-ramp-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "method": "union",
+   "ours": 28.42082619047619,
+   "n": 5,
+   "published": 41.4,
+   "gap": -12.979173809523807,
+   "run_ids": [
+    "tiny-t10-lim-th0-union-s1548469598-p1",
+    "tiny-t10-lim-th0-union-s4117124958-p1",
+    "tiny-t10-lim-th0-union-s3031821267-p1",
+    "tiny-t10-lim-th0-union-s132157976-p1",
+    "tiny-t10-lim-th0-union-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.1",
+   "method": "smart",
+   "ours": 33.775580952380956,
+   "n": 5,
+   "published": 46.51,
+   "gap": -12.734419047619042,
+   "run_ids": [
+    "tiny-t10-lim-th0.1-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.1-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.1-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.1-smart-s132157976-p1",
+    "tiny-t10-lim-th0.1-smart-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.1",
+   "method": "ramp",
+   "ours": 34.3025865079365,
+   "n": 5,
+   "published": 43.89,
+   "gap": -9.587413492063497,
+   "run_ids": [
+    "tiny-t10-lim-th0.1-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.1-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.1-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.1-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.1-ramp-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.1",
+   "method": "union",
+   "ours": 31.78814444444444,
+   "n": 5,
+   "published": null,
+   "gap": null,
+   "run_ids": [
+    "tiny-t10-lim-th0.1-union-s1548469598-p1",
+    "tiny-t10-lim-th0.1-union-s4117124958-p1",
+    "tiny-t10-lim-th0.1-union-s3031821267-p1",
+    "tiny-t10-lim-th0.1-union-s132157976-p1",
+    "tiny-t10-lim-th0.1-union-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.2",
+   "method": "smart",
+   "ours": 37.0113253968254,
+   "n": 5,
+   "published": 47.7,
+   "gap": -10.688674603174604,
+   "run_ids": [
+    "tiny-t10-lim-th0.2-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.2-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.2-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.2-smart-s132157976-p1",
+    "tiny-t10-lim-th0.2-smart-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.2",
+   "method": "ramp",
+   "ours": 35.84151904761905,
+   "n": 5,
+   "published": 44.54,
+   "gap": -8.698480952380947,
+   "run_ids": [
+    "tiny-t10-lim-th0.2-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.2-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.2-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.2-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.2-ramp-s1821027904-p1"
+   ]
+  },
+  {
+   "cell": "tiny-t10-lim-th0.2",
+   "method": "union",
+   "ours": 34.35374761904762,
+   "n": 5,
+   "published": null,
+   "gap": null,
+   "run_ids": [
+    "tiny-t10-lim-th0.2-union-s1548469598-p1",
+    "tiny-t10-lim-th0.2-union-s4117124958-p1",
+    "tiny-t10-lim-th0.2-union-s3031821267-p1",
+    "tiny-t10-lim-th0.2-union-s132157976-p1",
+    "tiny-t10-lim-th0.2-union-s1821027904-p1"
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "cell": "cifar10-t5-k200-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 53.34811111111111
+    }
+   },
+   "a": "cifar10-t5-k200-th0/ramp",
+   "b": "cifar10-t5-k200-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar10-t5-k200-th0-ramp-s132157976-p1",
+    "cifar10-t5-k200-th0-ramp-s1821027904-p1",
+    "cifar10-t5-k200-th0-smart-s132157976-p1",
+    "cifar10-t5-k200-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar10-t5-k200-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k200-th0-ramp-s4117124958-p1",
+    "cifar10-t5-k200-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k200-th0-smart-s1548469598-p1",
+    "cifar10-t5-k200-th0-smart-s4117124958-p1",
+    "cifar10-t5-k200-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 51.78694444444445,
+   "mean_b": 53.34811111111111,
+   "diff": -1.5611666666666626,
+   "lo": -5.465109972606711,
+   "hi": 2.342776639273385,
+   "final_diff": -3.976666666666663,
+   "final_a": 26.700000000000003,
+   "final_b": 30.676666666666666
+  },
+  {
+   "cell": "cifar10-t5-k500-th0",
+   "variant": "smart",
+   "call": "RAMP SUFFICES",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 60.34427777777777
+    }
+   },
+   "a": "cifar10-t5-k500-th0/ramp",
+   "b": "cifar10-t5-k500-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar10-t5-k500-th0-ramp-s132157976-p1",
+    "cifar10-t5-k500-th0-ramp-s1821027904-p1",
+    "cifar10-t5-k500-th0-smart-s132157976-p1",
+    "cifar10-t5-k500-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar10-t5-k500-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k500-th0-ramp-s4117124958-p1",
+    "cifar10-t5-k500-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k500-th0-smart-s1548469598-p1",
+    "cifar10-t5-k500-th0-smart-s4117124958-p1",
+    "cifar10-t5-k500-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 62.625944444444436,
+   "mean_b": 60.34427777777777,
+   "diff": 2.2816666666666663,
+   "lo": 0.2192326119803374,
+   "hi": 4.344100721352995,
+   "final_diff": 2.8500000000000014,
+   "final_a": 44.00333333333333,
+   "final_b": 41.15333333333333
+  },
+  {
+   "cell": "cifar10-t5-k5120-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 70.2268888888889
+    }
+   },
+   "a": "cifar10-t5-k5120-th0/ramp",
+   "b": "cifar10-t5-k5120-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar10-t5-k5120-th0-ramp-s132157976-p1",
+    "cifar10-t5-k5120-th0-ramp-s1821027904-p1",
+    "cifar10-t5-k5120-th0-smart-s132157976-p1",
+    "cifar10-t5-k5120-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar10-t5-k5120-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k5120-th0-ramp-s4117124958-p1",
+    "cifar10-t5-k5120-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k5120-th0-smart-s1548469598-p1",
+    "cifar10-t5-k5120-th0-smart-s4117124958-p1",
+    "cifar10-t5-k5120-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 74.8611111111111,
+   "mean_b": 70.2268888888889,
+   "diff": 4.634222222222216,
+   "lo": -0.7538359152863592,
+   "hi": 10.022280359730791,
+   "final_diff": 7.359999999999999,
+   "final_a": 72.10000000000001,
+   "final_b": 64.74000000000001
+  },
+  {
+   "cell": "cifar100-t20-lim-th0",
+   "variant": "smart",
+   "call": "RAMP SUFFICES",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 14.461726376936904
+    }
+   },
+   "a": "cifar100-t20-lim-th0/ramp",
+   "b": "cifar100-t20-lim-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t20-lim-th0-ramp-s132157976-p1",
+    "cifar100-t20-lim-th0-ramp-s1821027904-p1",
+    "cifar100-t20-lim-th0-smart-s132157976-p1",
+    "cifar100-t20-lim-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t20-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t20-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t20-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t20-lim-th0-smart-s1548469598-p1",
+    "cifar100-t20-lim-th0-smart-s4117124958-p1",
+    "cifar100-t20-lim-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 21.96634872143967,
+   "mean_b": 14.461726376936904,
+   "diff": 7.504622344502761,
+   "lo": 6.965309418143501,
+   "hi": 8.043935270862022,
+   "final_diff": 11.493333333333332,
+   "final_a": 18.709999999999997,
+   "final_b": 7.216666666666666
+  },
+  {
+   "cell": "cifar100-t5-k200-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 37.673388888888894
+    }
+   },
+   "a": "cifar100-t5-k200-th0/ramp",
+   "b": "cifar100-t5-k200-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t5-k200-th0-ramp-s132157976-p1",
+    "cifar100-t5-k200-th0-ramp-s1821027904-p1",
+    "cifar100-t5-k200-th0-smart-s132157976-p1",
+    "cifar100-t5-k200-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t5-k200-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k200-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k200-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k200-th0-smart-s1548469598-p1",
+    "cifar100-t5-k200-th0-smart-s4117124958-p1",
+    "cifar100-t5-k200-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 36.53405555555556,
+   "mean_b": 37.673388888888894,
+   "diff": -1.139333333333333,
+   "lo": -2.557722267684289,
+   "hi": 0.2790556010176226,
+   "final_diff": -0.28000000000000114,
+   "final_a": 18.430000000000003,
+   "final_b": 18.710000000000004
+  },
+  {
+   "cell": "cifar100-t5-k500-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 41.32494444444445
+    }
+   },
+   "a": "cifar100-t5-k500-th0/ramp",
+   "b": "cifar100-t5-k500-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t5-k500-th0-ramp-s132157976-p1",
+    "cifar100-t5-k500-th0-ramp-s1821027904-p1",
+    "cifar100-t5-k500-th0-smart-s132157976-p1",
+    "cifar100-t5-k500-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t5-k500-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k500-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k500-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k500-th0-smart-s1548469598-p1",
+    "cifar100-t5-k500-th0-smart-s4117124958-p1",
+    "cifar100-t5-k500-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 41.61461111111111,
+   "mean_b": 41.32494444444445,
+   "diff": 0.28966666666666424,
+   "lo": -7.849567576134272,
+   "hi": 8.4289009094676,
+   "final_diff": 0.6066666666666691,
+   "final_a": 23.213333333333335,
+   "final_b": 22.606666666666666
+  },
+  {
+   "cell": "cifar100-t5-k5120-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 58.026611111111116
+    }
+   },
+   "a": "cifar100-t5-k5120-th0/ramp",
+   "b": "cifar100-t5-k5120-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t5-k5120-th0-ramp-s132157976-p1",
+    "cifar100-t5-k5120-th0-ramp-s1821027904-p1",
+    "cifar100-t5-k5120-th0-smart-s132157976-p1",
+    "cifar100-t5-k5120-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t5-k5120-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k5120-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k5120-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k5120-th0-smart-s1548469598-p1",
+    "cifar100-t5-k5120-th0-smart-s4117124958-p1",
+    "cifar100-t5-k5120-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 59.57183333333333,
+   "mean_b": 58.026611111111116,
+   "diff": 1.5452222222222243,
+   "lo": -12.599073740883336,
+   "hi": 15.689518185327783,
+   "final_diff": 3.0233333333333334,
+   "final_a": 53.78,
+   "final_b": 50.75666666666667
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 5,
+     "smart_mean": 52.71366666666667
+    },
+    "smart_d3": {
+     "n": 5,
+     "smart_mean": 49.45186666666667
+    },
+    "smart_tuned": {
+     "n": 5,
+     "smart_mean": 52.43723333333334
+    }
+   },
+   "a": "cifar100-t5-lim-th0/ramp",
+   "b": "cifar100-t5-lim-th0/smart",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1",
+    "cifar100-t5-lim-th0-smart-s1548469598-p1",
+    "cifar100-t5-lim-th0-smart-s4117124958-p1",
+    "cifar100-t5-lim-th0-smart-s3031821267-p1",
+    "cifar100-t5-lim-th0-smart-s132157976-p1",
+    "cifar100-t5-lim-th0-smart-s1821027904-p1"
+   ],
+   "mean_a": 53.47913333333334,
+   "mean_b": 52.71366666666667,
+   "diff": 0.7654666666666671,
+   "lo": -0.9783586683526476,
+   "hi": 2.509292001685982,
+   "final_diff": 0.4440000000000026,
+   "final_a": 47.944,
+   "final_b": 47.5
+  },
+  {
+   "cell": "cifar100-t5-lim-th0.2",
+   "variant": "smart_d3",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 57.330666666666666
+    },
+    "smart_d3": {
+     "n": 3,
+     "smart_mean": 57.338166666666666
+    }
+   },
+   "a": "cifar100-t5-lim-th0.2/ramp",
+   "b": "cifar100-t5-lim-th0.2/smart_d3",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t5-lim-th0.2-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1821027904-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s132157976-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s3031821267-p1"
+   ],
+   "mean_a": 54.87888888888889,
+   "mean_b": 57.338166666666666,
+   "diff": -2.4592777777777832,
+   "lo": -4.5414429799569955,
+   "hi": -0.3771125755985709,
+   "final_diff": -2.086666666666673,
+   "final_a": 48.65,
+   "final_b": 50.73666666666667
+  },
+  {
+   "cell": "cifar100-t5-unl-th0",
+   "variant": "smart",
+   "call": "SMART REPLAY WINS",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 67.90277777777779
+    }
+   },
+   "a": "cifar100-t5-unl-th0/ramp",
+   "b": "cifar100-t5-unl-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "cifar100-t5-unl-th0-ramp-s132157976-p1",
+    "cifar100-t5-unl-th0-ramp-s1821027904-p1",
+    "cifar100-t5-unl-th0-smart-s132157976-p1",
+    "cifar100-t5-unl-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "cifar100-t5-unl-th0-ramp-s1548469598-p1",
+    "cifar100-t5-unl-th0-ramp-s4117124958-p1",
+    "cifar100-t5-unl-th0-ramp-s3031821267-p1",
+    "cifar100-t5-unl-th0-smart-s1548469598-p1",
+    "cifar100-t5-unl-th0-smart-s4117124958-p1",
+    "cifar100-t5-unl-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 63.62927777777778,
+   "mean_b": 67.90277777777779,
+   "diff": -4.273500000000003,
+   "lo": -7.747858629809691,
+   "hi": -0.7991413701903141,
+   "final_diff": -3.279999999999994,
+   "final_a": 61.98666666666667,
+   "final_b": 65.26666666666667
+  },
+  {
+   "cell": "rmnist-t5-lim-th0",
+   "variant": "smart",
+   "call": "RAMP SUFFICES",
+   "candidates": {
+    "smart": {
+     "n": 3,
+     "smart_mean": 93.0791888888889
+    }
+   },
+   "a": "rmnist-t5-lim-th0/ramp",
+   "b": "rmnist-t5-lim-th0/smart",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [
+    "rmnist-t5-lim-th0-ramp-s132157976-p1",
+    "rmnist-t5-lim-th0-ramp-s1821027904-p1",
+    "rmnist-t5-lim-th0-smart-s132157976-p1",
+    "rmnist-t5-lim-th0-smart-s1821027904-p1"
+   ],
+   "run_ids": [
+    "rmnist-t5-lim-th0-ramp-s1548469598-p1",
+    "rmnist-t5-lim-th0-ramp-s4117124958-p1",
+    "rmnist-t5-lim-th0-ramp-s3031821267-p1",
+    "rmnist-t5-lim-th0-smart-s1548469598-p1",
+    "rmnist-t5-lim-th0-smart-s4117124958-p1",
+    "rmnist-t5-lim-th0-smart-s3031821267-p1"
+   ],
+   "mean_a": 93.52612222222223,
+   "mean_b": 93.0791888888889,
+   "diff": 0.44693333333333385,
+   "lo": 0.24046159387489374,
+   "hi": 0.653405072791774,
+   "final_diff": 0.7879999999999967,
+   "final_a": 92.072,
+   "final_b": 91.284
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 5,
+     "smart_mean": 27.35278333333333
+    }
+   },
+   "a": "tiny-t10-lim-th0/ramp",
+   "b": "tiny-t10-lim-th0/smart",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s132157976-p1",
+    "tiny-t10-lim-th0-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0-smart-s1548469598-p1",
+    "tiny-t10-lim-th0-smart-s4117124958-p1",
+    "tiny-t10-lim-th0-smart-s3031821267-p1",
+    "tiny-t10-lim-th0-smart-s132157976-p1",
+    "tiny-t10-lim-th0-smart-s1821027904-p1"
+   ],
+   "mean_a": 31.30347380952381,
+   "mean_b": 27.35278333333333,
+   "diff": 3.9506904761904758,
+   "lo": -0.9628221989400267,
+   "hi": 8.864203151320979,
+   "final_diff": 4.174000000000003,
+   "final_a": 31.6,
+   "final_b": 27.426
+  },
+  {
+   "cell": "tiny-t10-lim-th0.1",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 5,
+     "smart_mean": 33.775580952380956
+    }
+   },
+   "a": "tiny-t10-lim-th0.1/ramp",
+   "b": "tiny-t10-lim-th0.1/smart",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0.1-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.1-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.1-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.1-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.1-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0.1-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.1-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.1-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.1-smart-s132157976-p1",
+    "tiny-t10-lim-th0.1-smart-s1821027904-p1"
+   ],
+   "mean_a": 34.3025865079365,
+   "mean_b": 33.775580952380956,
+   "diff": 0.5270055555555515,
+   "lo": -1.9628371350285845,
+   "hi": 3.0168482461396877,
+   "final_diff": -0.46999999999999886,
+   "final_a": 32.622,
+   "final_b": 33.092
+  },
+  {
+   "cell": "tiny-t10-lim-th0.2",
+   "variant": "smart",
+   "call": "UNDECIDED",
+   "candidates": {
+    "smart": {
+     "n": 5,
+     "smart_mean": 37.0113253968254
+    }
+   },
+   "a": "tiny-t10-lim-th0.2/ramp",
+   "b": "tiny-t10-lim-th0.2/smart",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0.2-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.2-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.2-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.2-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.2-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0.2-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.2-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.2-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.2-smart-s132157976-p1",
+    "tiny-t10-lim-th0.2-smart-s1821027904-p1"
+   ],
+   "mean_a": 35.84151904761905,
+   "mean_b": 37.0113253968254,
+   "diff": -1.1698063492063526,
+   "lo": -3.4488319575506248,
+   "hi": 1.1092192591379195,
+   "final_diff": -1.3440000000000012,
+   "final_a": 33.192,
+   "final_b": 34.536
+  }
+ ],
+ "cells_without_decision": [],
+ "fixed_minus_ramp": [
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "fixed0.5",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/fixed0.5",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s1821027904-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1"
+   ],
+   "mean_a": 53.6161,
+   "mean_b": 53.47913333333334,
+   "diff": 0.13696666666666743,
+   "lo": -1.5811172561178897,
+   "hi": 1.8550505894512244,
+   "final_diff": -3.0160000000000053,
+   "final_a": 44.928,
+   "final_b": 47.944
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "fixed0.6",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/fixed0.6",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-fixed0.6-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s1821027904-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1"
+   ],
+   "mean_a": 51.80786666666667,
+   "mean_b": 53.47913333333334,
+   "diff": -1.6712666666666665,
+   "lo": -4.2756452608581395,
+   "hi": 0.9331119275248065,
+   "final_diff": -5.4680000000000035,
+   "final_a": 42.476,
+   "final_b": 47.944
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "fixed0.7",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/fixed0.7",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-fixed0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s1821027904-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1"
+   ],
+   "mean_a": 52.65506666666666,
+   "mean_b": 53.47913333333334,
+   "diff": -0.8240666666666698,
+   "lo": -2.84128326606357,
+   "hi": 1.1931499327302306,
+   "final_diff": -5.492000000000004,
+   "final_a": 42.452,
+   "final_b": 47.944
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "fixed0.8",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/fixed0.8",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-fixed0.8-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s1821027904-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1"
+   ],
+   "mean_a": 52.52543333333333,
+   "mean_b": 53.47913333333334,
+   "diff": -0.9537000000000034,
+   "lo": -1.9344986563942848,
+   "hi": 0.027098656394277998,
+   "final_diff": -5.406000000000006,
+   "final_a": 42.538,
+   "final_b": 47.944
+  },
+  {
+   "cell": "cifar100-t5-lim-th0.2",
+   "arm_a": "fixed0.5",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0.2/fixed0.5",
+   "b": "cifar100-t5-lim-th0.2/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0.2-fixed0.5-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.5-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.5-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1"
+   ],
+   "mean_a": 56.03127777777778,
+   "mean_b": 54.87888888888889,
+   "diff": 1.1523888888888933,
+   "lo": -2.057618997589443,
+   "hi": 4.36239677536723,
+   "final_diff": -1.6866666666666674,
+   "final_a": 46.96333333333333,
+   "final_b": 48.65
+  },
+  {
+   "cell": "cifar100-t5-lim-th0.2",
+   "arm_a": "fixed0.6",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0.2/fixed0.6",
+   "b": "cifar100-t5-lim-th0.2/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0.2-fixed0.6-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.6-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.6-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1"
+   ],
+   "mean_a": 54.46872222222222,
+   "mean_b": 54.87888888888889,
+   "diff": -0.4101666666666664,
+   "lo": -5.483406099801503,
+   "hi": 4.66307276646817,
+   "final_diff": -4.246666666666663,
+   "final_a": 44.403333333333336,
+   "final_b": 48.65
+  },
+  {
+   "cell": "cifar100-t5-lim-th0.2",
+   "arm_a": "fixed0.7",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0.2/fixed0.7",
+   "b": "cifar100-t5-lim-th0.2/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0.2-fixed0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1"
+   ],
+   "mean_a": 54.84077777777778,
+   "mean_b": 54.87888888888889,
+   "diff": -0.038111111111111505,
+   "lo": -3.3653067383576944,
+   "hi": 3.289084516135471,
+   "final_diff": -4.376666666666665,
+   "final_a": 44.27333333333333,
+   "final_b": 48.65
+  },
+  {
+   "cell": "cifar100-t5-lim-th0.2",
+   "arm_a": "fixed0.8",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0.2/fixed0.8",
+   "b": "cifar100-t5-lim-th0.2/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0.2-fixed0.8-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.8-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.8-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1"
+   ],
+   "mean_a": 53.92688888888889,
+   "mean_b": 54.87888888888889,
+   "diff": -0.9519999999999958,
+   "lo": -5.4103595713791375,
+   "hi": 3.506359571379146,
+   "final_diff": -5.659999999999997,
+   "final_a": 42.99,
+   "final_b": 48.65
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "arm_a": "fixed0.5",
+   "arm_b": "ramp",
+   "a": "tiny-t10-lim-th0/fixed0.5",
+   "b": "tiny-t10-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0-fixed0.5-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.5-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.5-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 32.680120370370375,
+   "mean_b": 30.124071428571426,
+   "diff": 2.5560489417989465,
+   "lo": -1.7688069651629825,
+   "hi": 6.880904848760876,
+   "final_diff": -5.653333333333329,
+   "final_a": 25.77,
+   "final_b": 31.42333333333333
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "arm_a": "fixed0.6",
+   "arm_b": "ramp",
+   "a": "tiny-t10-lim-th0/fixed0.6",
+   "b": "tiny-t10-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0-fixed0.6-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.6-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.6-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 31.117579365079365,
+   "mean_b": 30.124071428571426,
+   "diff": 0.9935079365079389,
+   "lo": -2.219402398668669,
+   "hi": 4.206418271684546,
+   "final_diff": -8.803333333333327,
+   "final_a": 22.62,
+   "final_b": 31.42333333333333
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "arm_a": "fixed0.7",
+   "arm_b": "ramp",
+   "a": "tiny-t10-lim-th0/fixed0.7",
+   "b": "tiny-t10-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0-fixed0.7-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.7-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.7-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 29.555373015873016,
+   "mean_b": 30.124071428571426,
+   "diff": -0.5686984126984088,
+   "lo": -7.686157886678913,
+   "hi": 6.548761061282095,
+   "final_diff": -9.926666666666659,
+   "final_a": 21.49666666666667,
+   "final_b": 31.42333333333333
+  },
+  {
+   "cell": "tiny-t10-lim-th0",
+   "arm_a": "fixed0.8",
+   "arm_b": "ramp",
+   "a": "tiny-t10-lim-th0/fixed0.8",
+   "b": "tiny-t10-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "tiny-t10-lim-th0-fixed0.8-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.8-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.8-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 29.507498677248677,
+   "mean_b": 30.124071428571426,
+   "diff": -0.6165727513227495,
+   "lo": -6.233244867632976,
+   "hi": 5.000099364987477,
+   "final_diff": -10.75666666666666,
+   "final_a": 20.666666666666668,
+   "final_b": 31.42333333333333
+  }
+ ],
+ "ramp_variants": [
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "ramp0.1-0.7",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/ramp0.1-0.7",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 53.81422222222222,
+   "mean_b": 55.12855555555556,
+   "diff": -1.314333333333335,
+   "lo": -3.698696585312595,
+   "hi": 1.0700299186459248,
+   "final_diff": -1.0633333333333326,
+   "final_a": 47.376666666666665,
+   "final_b": 48.44
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "ramp0.3-0.9",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/ramp0.3-0.9",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 54.55544444444445,
+   "mean_b": 55.12855555555556,
+   "diff": -0.5731111111111081,
+   "lo": -6.157795288679573,
+   "hi": 5.011573066457357,
+   "final_diff": -1.8099999999999952,
+   "final_a": 46.63,
+   "final_b": 48.44
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "ramp0.3-0.7",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/ramp0.3-0.7",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 55.16266666666667,
+   "mean_b": 55.12855555555556,
+   "diff": 0.03411111111110898,
+   "lo": -1.4621652250385495,
+   "hi": 1.5303874472607675,
+   "final_diff": -1.643333333333338,
+   "final_a": 46.79666666666666,
+   "final_b": 48.44
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "ramp0.1-0.9",
+   "arm_b": "ramp",
+   "a": "cifar100-t5-lim-th0/ramp0.1-0.9",
+   "b": "cifar100-t5-lim-th0/ramp",
+   "n": 3,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1"
+   ],
+   "mean_a": 53.410277777777786,
+   "mean_b": 55.12855555555556,
+   "diff": -1.7182777777777716,
+   "lo": -7.525446760216699,
+   "hi": 4.088891204661156,
+   "final_diff": -0.2566666666666606,
+   "final_a": 48.18333333333334,
+   "final_b": 48.44
+  }
+ ],
+ "windows": [
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win0",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win0",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win0-s1548469598-p1",
+    "cifar100-t5-lim-th0-win0-s4117124958-p1",
+    "cifar100-t5-lim-th0-win0-s3031821267-p1",
+    "cifar100-t5-lim-th0-win0-s132157976-p1",
+    "cifar100-t5-lim-th0-win0-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 54.736966666666675,
+   "mean_b": 53.32023333333334,
+   "diff": 1.4167333333333332,
+   "lo": -2.0125670328884313,
+   "hi": 4.846033699555098,
+   "final_diff": -0.40799999999999415,
+   "final_a": 46.314,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win1",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win1",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win1-s1548469598-p1",
+    "cifar100-t5-lim-th0-win1-s4117124958-p1",
+    "cifar100-t5-lim-th0-win1-s3031821267-p1",
+    "cifar100-t5-lim-th0-win1-s132157976-p1",
+    "cifar100-t5-lim-th0-win1-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 53.205933333333334,
+   "mean_b": 53.32023333333334,
+   "diff": -0.11429999999999865,
+   "lo": -1.7539282785873724,
+   "hi": 1.525328278587375,
+   "final_diff": -1.083999999999996,
+   "final_a": 45.638,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win2",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win2",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win2-s1548469598-p1",
+    "cifar100-t5-lim-th0-win2-s4117124958-p1",
+    "cifar100-t5-lim-th0-win2-s3031821267-p1",
+    "cifar100-t5-lim-th0-win2-s132157976-p1",
+    "cifar100-t5-lim-th0-win2-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 52.90410000000001,
+   "mean_b": 53.32023333333334,
+   "diff": -0.41613333333333175,
+   "lo": -2.781327664420347,
+   "hi": 1.9490609977536832,
+   "final_diff": -1.3939999999999984,
+   "final_a": 45.327999999999996,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win3",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win3",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win3-s1548469598-p1",
+    "cifar100-t5-lim-th0-win3-s4117124958-p1",
+    "cifar100-t5-lim-th0-win3-s3031821267-p1",
+    "cifar100-t5-lim-th0-win3-s132157976-p1",
+    "cifar100-t5-lim-th0-win3-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 53.970866666666666,
+   "mean_b": 53.32023333333334,
+   "diff": 0.6506333333333316,
+   "lo": -2.4255315889761655,
+   "hi": 3.7267982556428287,
+   "final_diff": 0.014000000000010004,
+   "final_a": 46.736000000000004,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win4",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win4",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win4-s1548469598-p1",
+    "cifar100-t5-lim-th0-win4-s4117124958-p1",
+    "cifar100-t5-lim-th0-win4-s3031821267-p1",
+    "cifar100-t5-lim-th0-win4-s132157976-p1",
+    "cifar100-t5-lim-th0-win4-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 54.12153333333333,
+   "mean_b": 53.32023333333334,
+   "diff": 0.8012999999999991,
+   "lo": -1.4911989556064453,
+   "hi": 3.0937989556064434,
+   "final_diff": 0.3340000000000032,
+   "final_a": 47.056,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win5",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win5",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win5-s1548469598-p1",
+    "cifar100-t5-lim-th0-win5-s4117124958-p1",
+    "cifar100-t5-lim-th0-win5-s3031821267-p1",
+    "cifar100-t5-lim-th0-win5-s132157976-p1",
+    "cifar100-t5-lim-th0-win5-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 53.29943333333333,
+   "mean_b": 53.32023333333334,
+   "diff": -0.02079999999999842,
+   "lo": -1.9694757079368055,
+   "hi": 1.9278757079368087,
+   "final_diff": -0.6239999999999952,
+   "final_a": 46.098,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win6",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win6",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win6-s1548469598-p1",
+    "cifar100-t5-lim-th0-win6-s4117124958-p1",
+    "cifar100-t5-lim-th0-win6-s3031821267-p1",
+    "cifar100-t5-lim-th0-win6-s132157976-p1",
+    "cifar100-t5-lim-th0-win6-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 53.85093333333333,
+   "mean_b": 53.32023333333334,
+   "diff": 0.5306999999999974,
+   "lo": -2.920573998176525,
+   "hi": 3.9819739981765196,
+   "final_diff": 0.21600000000000819,
+   "final_a": 46.938,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win7",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win7",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win7-s1548469598-p1",
+    "cifar100-t5-lim-th0-win7-s4117124958-p1",
+    "cifar100-t5-lim-th0-win7-s3031821267-p1",
+    "cifar100-t5-lim-th0-win7-s132157976-p1",
+    "cifar100-t5-lim-th0-win7-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 53.1375,
+   "mean_b": 53.32023333333334,
+   "diff": -0.1827333333333371,
+   "lo": -2.7585222365088873,
+   "hi": 2.393055569842213,
+   "final_diff": 0.1880000000000095,
+   "final_a": 46.910000000000004,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win8",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win8",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win8-s1548469598-p1",
+    "cifar100-t5-lim-th0-win8-s4117124958-p1",
+    "cifar100-t5-lim-th0-win8-s3031821267-p1",
+    "cifar100-t5-lim-th0-win8-s132157976-p1",
+    "cifar100-t5-lim-th0-win8-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 54.41706666666666,
+   "mean_b": 53.32023333333334,
+   "diff": 1.096833333333332,
+   "lo": -1.3109881777615782,
+   "hi": 3.5046548444282424,
+   "final_diff": 2.000000000000007,
+   "final_a": 48.722,
+   "final_b": 46.721999999999994
+  },
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "win9",
+   "arm_b": "base0.3",
+   "a": "cifar100-t5-lim-th0/win9",
+   "b": "cifar100-t5-lim-th0/base0.3",
+   "n": 5,
+   "seeds": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-win9-s1548469598-p1",
+    "cifar100-t5-lim-th0-win9-s4117124958-p1",
+    "cifar100-t5-lim-th0-win9-s3031821267-p1",
+    "cifar100-t5-lim-th0-win9-s132157976-p1",
+    "cifar100-t5-lim-th0-win9-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1"
+   ],
+   "mean_a": 55.855399999999996,
+   "mean_b": 53.32023333333334,
+   "diff": 2.535166666666663,
+   "lo": -0.6933265481089075,
+   "hi": 5.7636598814422335,
+   "final_diff": 1.8500000000000014,
+   "final_a": 48.571999999999996,
+   "final_b": 46.721999999999994
+  }
+ ],
+ "frozen": [
+  {
+   "cell": "cifar100-t5-lim-th0",
+   "arm_a": "frozen_s0",
+   "arm_b": "smart",
+   "a": "cifar100-t5-lim-th0/frozen_s0",
+   "b": "cifar100-t5-lim-th0/smart",
+   "n": 4,
+   "seeds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "missing": [],
+   "run_ids": [
+    "cifar100-t5-lim-th0-frozen_s0-s4117124958-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s3031821267-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s132157976-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s1821027904-p1",
+    "cifar100-t5-lim-th0-smart-s4117124958-p1",
+    "cifar100-t5-lim-th0-smart-s3031821267-p1",
+    "cifar100-t5-lim-th0-smart-s132157976-p1",
+    "cifar100-t5-lim-th0-smart-s1821027904-p1"
+   ],
+   "mean_a": 52.948875,
+   "mean_b": 52.03266666666667,
+   "diff": 0.9162083333333335,
+   "lo": -0.04637854883876813,
+   "hi": 1.878795215505435,
+   "final_diff": 0.8299999999999983,
+   "final_a": 48.0475,
+   "final_b": 47.2175
+  }
+ ],
+ "selection": {
+  "table": [
+   {
+    "gamma": 0.1,
+    "drho": 0,
+    "stage": 54.417500000000004,
+    "final": 48.35,
+    "run_id": "cifar100-t5-lim-th0-sel_g0.1_d0-s1833488393-p1"
+   },
+   {
+    "gamma": 1,
+    "drho": 0.5,
+    "stage": 53.5355,
+    "final": 47.14,
+    "run_id": "cifar100-t5-lim-th0-sel_g1_d0.5-s1833488393-p1"
+   },
+   {
+    "gamma": 1,
+    "drho": 0,
+    "stage": 52.775,
+    "final": 45.05,
+    "run_id": "cifar100-t5-lim-th0-sel_g1_d0-s1833488393-p1"
+   },
+   {
+    "gamma": 0.1,
+    "drho": 0.5,
+    "stage": 52.687333333333335,
+    "final": 47.11999999999999,
+    "run_id": "cifar100-t5-lim-th0-sel_g0.1_d0.5-s1833488393-p1"
+   },
+   {
+    "gamma": 1,
+    "drho": 2,
+    "stage": 52.62316666666667,
+    "final": 47.62,
+    "run_id": "cifar100-t5-lim-th0-sel_g1_d2-s1833488393-p1"
+   },
+   {
+    "gamma": 0.1,
+    "drho": 2,
+    "stage": 52.592166666666664,
+    "final": 46.94,
+    "run_id": "cifar100-t5-lim-th0-sel_g0.1_d2-s1833488393-p1"
+   },
+   {
+    "gamma": 1,
+    "drho": 4,
+    "stage": 49.07483333333334,
+    "final": 43.27,
+    "run_id": "cifar100-t5-lim-th0-sel_g1_d4-s1833488393-p1"
+   },
+   {
+    "gamma": 0.1,
+    "drho": 4,
+    "stage": 49.02683333333333,
+    "final": 42.13,
+    "run_id": "cifar100-t5-lim-th0-sel_g0.1_d4-s1833488393-p1"
+   },
+   {
+    "gamma": 10,
+    "drho": 4,
+    "stage": 48.361166666666676,
+    "final": 39.21,
+    "run_id": "cifar100-t5-lim-th0-sel_g10_d4-s1833488393-p1"
+   },
+   {
+    "gamma": 10,
+    "drho": 0,
+    "stage": 43.313,
+    "final": 38.54,
+    "run_id": "cifar100-t5-lim-th0-sel_g10_d0-s1833488393-p1"
+   },
+   {
+    "gamma": 10,
+    "drho": 0.5,
+    "stage": 42.86083333333333,
+    "final": 37.55,
+    "run_id": "cifar100-t5-lim-th0-sel_g10_d0.5-s1833488393-p1"
+   },
+   {
+    "gamma": 100,
+    "drho": 4,
+    "stage": 36.809666666666665,
+    "final": 29.189999999999998,
+    "run_id": "cifar100-t5-lim-th0-sel_g100_d4-s1833488393-p1"
+   },
+   {
+    "gamma": 10,
+    "drho": 2,
+    "stage": 36.34916666666667,
+    "final": 26.15,
+    "run_id": "cifar100-t5-lim-th0-sel_g10_d2-s1833488393-p1"
+   },
+   {
+    "gamma": 1000,
+    "drho": 4,
+    "stage": 32.036500000000004,
+    "final": 23.97,
+    "run_id": "cifar100-t5-lim-th0-sel_g1000_d4-s1833488393-p1"
+   },
+   {
+    "gamma": 100,
+    "drho": 2,
+    "stage": 31.68416666666667,
+    "final": 19.8,
+    "run_id": "cifar100-t5-lim-th0-sel_g100_d2-s1833488393-p1"
+   },
+   {
+    "gamma": 1000,
+    "drho": 2,
+    "stage": 27.255666666666666,
+    "final": 15.52,
+    "run_id": "cifar100-t5-lim-th0-sel_g1000_d2-s1833488393-p1"
+   },
+   {
+    "gamma": 1000,
+    "drho": 0.5,
+    "stage": 26.285666666666664,
+    "final": 14.620000000000001,
+    "run_id": "cifar100-t5-lim-th0-sel_g1000_d0.5-s1833488393-p1"
+   },
+   {
+    "gamma": 1000,
+    "drho": 0,
+    "stage": 26.249833333333335,
+    "final": 12.620000000000001,
+    "run_id": "cifar100-t5-lim-th0-sel_g1000_d0-s1833488393-p1"
+   },
+   {
+    "gamma": 100,
+    "drho": 0,
+    "stage": 26.16416666666667,
+    "final": 13.75,
+    "run_id": "cifar100-t5-lim-th0-sel_g100_d0-s1833488393-p1"
+   },
+   {
+    "gamma": 100,
+    "drho": 0.5,
+    "stage": 22.726166666666668,
+    "final": 8.26,
+    "run_id": "cifar100-t5-lim-th0-sel_g100_d0.5-s1833488393-p1"
+   }
+  ],
+  "missing": [],
+  "complete": true,
+  "pick": {
+   "gamma": 0.1,
+   "drho": 0,
+   "run_id": "cifar100-t5-lim-th0-sel_g0.1_d0-s1833488393-p1"
+  }
+ },
+ "costs": [
+  {
+   "benchmark": "cifar10",
+   "family": "fixed",
+   "n": 9,
+   "mean_wall_seconds": 356.0690999560886,
+   "mean_seconds_per_update": 0.06971568104426067,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.06940355889627962,
+   "total_dollars": 0.6246320300665166,
+   "n_with_cost": 9,
+   "run_ids": [
+    "cifar10-t5-k200-th0-fixed0.5-s1548469598-p1",
+    "cifar10-t5-k200-th0-fixed0.5-s3031821267-p1",
+    "cifar10-t5-k200-th0-fixed0.5-s4117124958-p1",
+    "cifar10-t5-k500-th0-fixed0.5-s1548469598-p1",
+    "cifar10-t5-k500-th0-fixed0.5-s3031821267-p1",
+    "cifar10-t5-k500-th0-fixed0.5-s4117124958-p1",
+    "cifar10-t5-k5120-th0-fixed0.5-s1548469598-p1",
+    "cifar10-t5-k5120-th0-fixed0.5-s3031821267-p1",
+    "cifar10-t5-k5120-th0-fixed0.5-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar10",
+   "family": "ramp",
+   "n": 9,
+   "mean_wall_seconds": 358.90186405181885,
+   "mean_seconds_per_update": 0.07027595796585083,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.06986189801926597,
+   "total_dollars": 0.6287570821733938,
+   "n_with_cost": 9,
+   "run_ids": [
+    "cifar10-t5-k200-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k200-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k200-th0-ramp-s4117124958-p1",
+    "cifar10-t5-k500-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k500-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k500-th0-ramp-s4117124958-p1",
+    "cifar10-t5-k5120-th0-ramp-s1548469598-p1",
+    "cifar10-t5-k5120-th0-ramp-s3031821267-p1",
+    "cifar10-t5-k5120-th0-ramp-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar10",
+   "family": "smart",
+   "n": 9,
+   "mean_wall_seconds": 373.0646760993534,
+   "mean_seconds_per_update": 0.07328919590844048,
+   "probe_forward_per_run": 3111.1111111111113,
+   "probe_pct_of_train_forward": 0.3111111111111111,
+   "mean_dollars": 0.0688325537359457,
+   "total_dollars": 0.6194929836235112,
+   "n_with_cost": 9,
+   "run_ids": [
+    "cifar10-t5-k200-th0-smart-s1548469598-p1",
+    "cifar10-t5-k200-th0-smart-s3031821267-p1",
+    "cifar10-t5-k200-th0-smart-s4117124958-p1",
+    "cifar10-t5-k500-th0-smart-s1548469598-p1",
+    "cifar10-t5-k500-th0-smart-s3031821267-p1",
+    "cifar10-t5-k500-th0-smart-s4117124958-p1",
+    "cifar10-t5-k5120-th0-smart-s1548469598-p1",
+    "cifar10-t5-k5120-th0-smart-s3031821267-p1",
+    "cifar10-t5-k5120-th0-smart-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "fixed",
+   "n": 44,
+   "mean_wall_seconds": 418.06325137073344,
+   "mean_seconds_per_update": 0.07320609811436046,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.07708759859943705,
+   "total_dollars": 3.3918543383752304,
+   "n_with_cost": 44,
+   "run_ids": [
+    "cifar100-t20-lim-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t20-lim-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t20-lim-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-k200-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t5-k200-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t5-k200-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-k500-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t5-k500-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t5-k500-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-k5120-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t5-k5120-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t5-k5120-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s1821027904-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.5-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s1821027904-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.6-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s1821027904-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s132157976-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s1548469598-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s1821027904-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s3031821267-p1",
+    "cifar100-t5-lim-th0-fixed0.8-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.5-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.5-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-fixed0.5-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.6-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.6-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-fixed0.6-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-fixed0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-fixed0.8-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-fixed0.8-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-fixed0.8-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "frozen",
+   "n": 4,
+   "mean_wall_seconds": 247.2257600426674,
+   "mean_seconds_per_update": 0.048369158685207365,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.07207857628001106,
+   "total_dollars": 0.21623572884003317,
+   "n_with_cost": 3,
+   "run_ids": [
+    "cifar100-t5-lim-th0-frozen_s0-s132157976-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s1821027904-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s3031821267-p1",
+    "cifar100-t5-lim-th0-frozen_s0-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "ramp",
+   "n": 35,
+   "mean_wall_seconds": 379.60432305335996,
+   "mean_seconds_per_update": 0.07194225713437917,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.07224445420120443,
+   "total_dollars": 2.528555897042155,
+   "n_with_cost": 35,
+   "run_ids": [
+    "cifar100-t20-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t20-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t20-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k200-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k200-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k200-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k500-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k500-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k500-th0-ramp-s4117124958-p1",
+    "cifar100-t5-k5120-th0-ramp-s1548469598-p1",
+    "cifar100-t5-k5120-th0-ramp-s3031821267-p1",
+    "cifar100-t5-k5120-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp-s132157976-p1",
+    "cifar100-t5-lim-th0-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp-s1821027904-p1",
+    "cifar100-t5-lim-th0-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp0.1-0.9-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.7-s4117124958-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s1548469598-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s3031821267-p1",
+    "cifar100-t5-lim-th0-ramp0.3-0.9-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-ramp-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-ramp-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-ramp-s4117124958-p1",
+    "cifar100-t5-unl-th0-ramp-s1548469598-p1",
+    "cifar100-t5-unl-th0-ramp-s3031821267-p1",
+    "cifar100-t5-unl-th0-ramp-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "smart",
+   "n": 56,
+   "mean_wall_seconds": 401.845137736627,
+   "mean_seconds_per_update": 0.07572002533662077,
+   "probe_forward_per_run": 22000.0,
+   "probe_pct_of_train_forward": 2.2,
+   "mean_dollars": 0.0850585549152678,
+   "total_dollars": 4.763279075254997,
+   "n_with_cost": 56,
+   "run_ids": [
+    "cifar100-t20-lim-th0-smart-s1548469598-p1",
+    "cifar100-t20-lim-th0-smart-s3031821267-p1",
+    "cifar100-t20-lim-th0-smart-s4117124958-p1",
+    "cifar100-t5-k200-th0-smart-s1548469598-p1",
+    "cifar100-t5-k200-th0-smart-s3031821267-p1",
+    "cifar100-t5-k200-th0-smart-s4117124958-p1",
+    "cifar100-t5-k500-th0-smart-s1548469598-p1",
+    "cifar100-t5-k500-th0-smart-s3031821267-p1",
+    "cifar100-t5-k500-th0-smart-s4117124958-p1",
+    "cifar100-t5-k5120-th0-smart-s1548469598-p1",
+    "cifar100-t5-k5120-th0-smart-s3031821267-p1",
+    "cifar100-t5-k5120-th0-smart-s4117124958-p1",
+    "cifar100-t5-lim-th0-sel_g0.1_d0-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g0.1_d0.5-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g0.1_d2-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g0.1_d4-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1000_d0-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1000_d0.5-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1000_d2-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1000_d4-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g100_d0-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g100_d0.5-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g100_d2-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g100_d4-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g10_d0-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g10_d0.5-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g10_d2-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g10_d4-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1_d0-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1_d0.5-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1_d2-s1833488393-p1",
+    "cifar100-t5-lim-th0-sel_g1_d4-s1833488393-p1",
+    "cifar100-t5-lim-th0-smart-s132157976-p1",
+    "cifar100-t5-lim-th0-smart-s1548469598-p1",
+    "cifar100-t5-lim-th0-smart-s1821027904-p1",
+    "cifar100-t5-lim-th0-smart-s3031821267-p1",
+    "cifar100-t5-lim-th0-smart-s4117124958-p1",
+    "cifar100-t5-lim-th0-smart_d3-s132157976-p1",
+    "cifar100-t5-lim-th0-smart_d3-s1548469598-p1",
+    "cifar100-t5-lim-th0-smart_d3-s1821027904-p1",
+    "cifar100-t5-lim-th0-smart_d3-s3031821267-p1",
+    "cifar100-t5-lim-th0-smart_d3-s4117124958-p1",
+    "cifar100-t5-lim-th0-smart_tuned-s132157976-p1",
+    "cifar100-t5-lim-th0-smart_tuned-s1548469598-p1",
+    "cifar100-t5-lim-th0-smart_tuned-s1821027904-p1",
+    "cifar100-t5-lim-th0-smart_tuned-s3031821267-p1",
+    "cifar100-t5-lim-th0-smart_tuned-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-smart-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-smart-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-smart-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-smart_d3-s4117124958-p1",
+    "cifar100-t5-unl-th0-smart-s1548469598-p1",
+    "cifar100-t5-unl-th0-smart-s3031821267-p1",
+    "cifar100-t5-unl-th0-smart-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "union",
+   "n": 11,
+   "mean_wall_seconds": 338.6415379480882,
+   "mean_seconds_per_update": 0.05891289729576607,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.07675440552627498,
+   "total_dollars": 0.8442984607890247,
+   "n_with_cost": 11,
+   "run_ids": [
+    "cifar100-t5-lim-th0-union-s132157976-p1",
+    "cifar100-t5-lim-th0-union-s1548469598-p1",
+    "cifar100-t5-lim-th0-union-s1821027904-p1",
+    "cifar100-t5-lim-th0-union-s3031821267-p1",
+    "cifar100-t5-lim-th0-union-s4117124958-p1",
+    "cifar100-t5-lim-th0.2-union-s1548469598-p1",
+    "cifar100-t5-lim-th0.2-union-s3031821267-p1",
+    "cifar100-t5-lim-th0.2-union-s4117124958-p1",
+    "cifar100-t5-unl-th0-union-s1548469598-p1",
+    "cifar100-t5-unl-th0-union-s3031821267-p1",
+    "cifar100-t5-unl-th0-union-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "cifar100",
+   "family": "window/base0.3",
+   "n": 55,
+   "mean_wall_seconds": 389.14445931261236,
+   "mean_seconds_per_update": 0.07632856064102866,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.07078130254871917,
+   "total_dollars": 3.8929716401795544,
+   "n_with_cost": 55,
+   "run_ids": [
+    "cifar100-t5-lim-th0-base0.3-s132157976-p1",
+    "cifar100-t5-lim-th0-base0.3-s1548469598-p1",
+    "cifar100-t5-lim-th0-base0.3-s1821027904-p1",
+    "cifar100-t5-lim-th0-base0.3-s3031821267-p1",
+    "cifar100-t5-lim-th0-base0.3-s4117124958-p1",
+    "cifar100-t5-lim-th0-win0-s132157976-p1",
+    "cifar100-t5-lim-th0-win0-s1548469598-p1",
+    "cifar100-t5-lim-th0-win0-s1821027904-p1",
+    "cifar100-t5-lim-th0-win0-s3031821267-p1",
+    "cifar100-t5-lim-th0-win0-s4117124958-p1",
+    "cifar100-t5-lim-th0-win1-s132157976-p1",
+    "cifar100-t5-lim-th0-win1-s1548469598-p1",
+    "cifar100-t5-lim-th0-win1-s1821027904-p1",
+    "cifar100-t5-lim-th0-win1-s3031821267-p1",
+    "cifar100-t5-lim-th0-win1-s4117124958-p1",
+    "cifar100-t5-lim-th0-win2-s132157976-p1",
+    "cifar100-t5-lim-th0-win2-s1548469598-p1",
+    "cifar100-t5-lim-th0-win2-s1821027904-p1",
+    "cifar100-t5-lim-th0-win2-s3031821267-p1",
+    "cifar100-t5-lim-th0-win2-s4117124958-p1",
+    "cifar100-t5-lim-th0-win3-s132157976-p1",
+    "cifar100-t5-lim-th0-win3-s1548469598-p1",
+    "cifar100-t5-lim-th0-win3-s1821027904-p1",
+    "cifar100-t5-lim-th0-win3-s3031821267-p1",
+    "cifar100-t5-lim-th0-win3-s4117124958-p1",
+    "cifar100-t5-lim-th0-win4-s132157976-p1",
+    "cifar100-t5-lim-th0-win4-s1548469598-p1",
+    "cifar100-t5-lim-th0-win4-s1821027904-p1",
+    "cifar100-t5-lim-th0-win4-s3031821267-p1",
+    "cifar100-t5-lim-th0-win4-s4117124958-p1",
+    "cifar100-t5-lim-th0-win5-s132157976-p1",
+    "cifar100-t5-lim-th0-win5-s1548469598-p1",
+    "cifar100-t5-lim-th0-win5-s1821027904-p1",
+    "cifar100-t5-lim-th0-win5-s3031821267-p1",
+    "cifar100-t5-lim-th0-win5-s4117124958-p1",
+    "cifar100-t5-lim-th0-win6-s132157976-p1",
+    "cifar100-t5-lim-th0-win6-s1548469598-p1",
+    "cifar100-t5-lim-th0-win6-s1821027904-p1",
+    "cifar100-t5-lim-th0-win6-s3031821267-p1",
+    "cifar100-t5-lim-th0-win6-s4117124958-p1",
+    "cifar100-t5-lim-th0-win7-s132157976-p1",
+    "cifar100-t5-lim-th0-win7-s1548469598-p1",
+    "cifar100-t5-lim-th0-win7-s1821027904-p1",
+    "cifar100-t5-lim-th0-win7-s3031821267-p1",
+    "cifar100-t5-lim-th0-win7-s4117124958-p1",
+    "cifar100-t5-lim-th0-win8-s132157976-p1",
+    "cifar100-t5-lim-th0-win8-s1548469598-p1",
+    "cifar100-t5-lim-th0-win8-s1821027904-p1",
+    "cifar100-t5-lim-th0-win8-s3031821267-p1",
+    "cifar100-t5-lim-th0-win8-s4117124958-p1",
+    "cifar100-t5-lim-th0-win9-s132157976-p1",
+    "cifar100-t5-lim-th0-win9-s1548469598-p1",
+    "cifar100-t5-lim-th0-win9-s1821027904-p1",
+    "cifar100-t5-lim-th0-win9-s3031821267-p1",
+    "cifar100-t5-lim-th0-win9-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "rmnist",
+   "family": "ramp",
+   "n": 3,
+   "mean_wall_seconds": 25.959895849227905,
+   "mean_seconds_per_update": 0.0031581613620122275,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.003515677956519303,
+   "total_dollars": 0.010547033869557909,
+   "n_with_cost": 3,
+   "run_ids": [
+    "rmnist-t5-lim-th0-ramp-s1548469598-p1",
+    "rmnist-t5-lim-th0-ramp-s3031821267-p1",
+    "rmnist-t5-lim-th0-ramp-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "rmnist",
+   "family": "smart",
+   "n": 3,
+   "mean_wall_seconds": 38.30671111742655,
+   "mean_seconds_per_update": 0.005318138519922892,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.003515677956519303,
+   "total_dollars": 0.010547033869557909,
+   "n_with_cost": 3,
+   "run_ids": [
+    "rmnist-t5-lim-th0-smart-s1548469598-p1",
+    "rmnist-t5-lim-th0-smart-s3031821267-p1",
+    "rmnist-t5-lim-th0-smart-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "rmnist",
+   "family": "union",
+   "n": 3,
+   "mean_wall_seconds": 25.999739567438763,
+   "mean_seconds_per_update": 0.003169425368309021,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.003515677956519303,
+   "total_dollars": 0.010547033869557909,
+   "n_with_cost": 3,
+   "run_ids": [
+    "rmnist-t5-lim-th0-union-s1548469598-p1",
+    "rmnist-t5-lim-th0-union-s3031821267-p1",
+    "rmnist-t5-lim-th0-union-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "tiny",
+   "family": "fixed",
+   "n": 12,
+   "mean_wall_seconds": 1028.1132730642955,
+   "mean_seconds_per_update": 0.10131604859034221,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 0.7313180570776264,
+   "total_dollars": 8.775816684931517,
+   "n_with_cost": 12,
+   "run_ids": [
+    "tiny-t10-lim-th0-fixed0.5-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.5-s3031821267-p1",
+    "tiny-t10-lim-th0-fixed0.5-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.6-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.6-s3031821267-p1",
+    "tiny-t10-lim-th0-fixed0.6-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.7-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.7-s3031821267-p1",
+    "tiny-t10-lim-th0-fixed0.7-s4117124958-p1",
+    "tiny-t10-lim-th0-fixed0.8-s1548469598-p1",
+    "tiny-t10-lim-th0-fixed0.8-s3031821267-p1",
+    "tiny-t10-lim-th0-fixed0.8-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "tiny",
+   "family": "ramp",
+   "n": 15,
+   "mean_wall_seconds": 1439.8842637221019,
+   "mean_seconds_per_update": 0.09831372699078399,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 1.0236446137600475,
+   "total_dollars": 15.354669206400711,
+   "n_with_cost": 15,
+   "run_ids": [
+    "tiny-t10-lim-th0-ramp-s132157976-p1",
+    "tiny-t10-lim-th0-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.1-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.1-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.1-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0.1-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.1-ramp-s4117124958-p1",
+    "tiny-t10-lim-th0.2-ramp-s132157976-p1",
+    "tiny-t10-lim-th0.2-ramp-s1548469598-p1",
+    "tiny-t10-lim-th0.2-ramp-s1821027904-p1",
+    "tiny-t10-lim-th0.2-ramp-s3031821267-p1",
+    "tiny-t10-lim-th0.2-ramp-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "tiny",
+   "family": "smart",
+   "n": 15,
+   "mean_wall_seconds": 1448.4562973022462,
+   "mean_seconds_per_update": 0.09891171033585497,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 1.0305015726135835,
+   "total_dollars": 15.457523589203754,
+   "n_with_cost": 15,
+   "run_ids": [
+    "tiny-t10-lim-th0-smart-s132157976-p1",
+    "tiny-t10-lim-th0-smart-s1548469598-p1",
+    "tiny-t10-lim-th0-smart-s1821027904-p1",
+    "tiny-t10-lim-th0-smart-s3031821267-p1",
+    "tiny-t10-lim-th0-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.1-smart-s132157976-p1",
+    "tiny-t10-lim-th0.1-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.1-smart-s1821027904-p1",
+    "tiny-t10-lim-th0.1-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.1-smart-s4117124958-p1",
+    "tiny-t10-lim-th0.2-smart-s132157976-p1",
+    "tiny-t10-lim-th0.2-smart-s1548469598-p1",
+    "tiny-t10-lim-th0.2-smart-s1821027904-p1",
+    "tiny-t10-lim-th0.2-smart-s3031821267-p1",
+    "tiny-t10-lim-th0.2-smart-s4117124958-p1"
+   ]
+  },
+  {
+   "benchmark": "tiny",
+   "family": "union",
+   "n": 15,
+   "mean_wall_seconds": 1434.1918077786763,
+   "mean_seconds_per_update": 0.09790705657609938,
+   "probe_forward_per_run": 0.0,
+   "probe_pct_of_train_forward": 0.0,
+   "mean_dollars": 1.0195183226916524,
+   "total_dollars": 15.292774840374786,
+   "n_with_cost": 15,
+   "run_ids": [
+    "tiny-t10-lim-th0-union-s132157976-p1",
+    "tiny-t10-lim-th0-union-s1548469598-p1",
+    "tiny-t10-lim-th0-union-s1821027904-p1",
+    "tiny-t10-lim-th0-union-s3031821267-p1",
+    "tiny-t10-lim-th0-union-s4117124958-p1",
+    "tiny-t10-lim-th0.1-union-s132157976-p1",
+    "tiny-t10-lim-th0.1-union-s1548469598-p1",
+    "tiny-t10-lim-th0.1-union-s1821027904-p1",
+    "tiny-t10-lim-th0.1-union-s3031821267-p1",
+    "tiny-t10-lim-th0.1-union-s4117124958-p1",
+    "tiny-t10-lim-th0.2-union-s132157976-p1",
+    "tiny-t10-lim-th0.2-union-s1548469598-p1",
+    "tiny-t10-lim-th0.2-union-s1821027904-p1",
+    "tiny-t10-lim-th0.2-union-s3031821267-p1",
+    "tiny-t10-lim-th0.2-union-s4117124958-p1"
+   ]
+  }
+ ],
+ "total_dollars": 72.42250265886386,
+ "missing": {
+  "expected": 298,
+  "present": 298,
+  "missing": [],
+  "failed_or_unreadable": {},
+  "unexpected_present": []
+ }
+}

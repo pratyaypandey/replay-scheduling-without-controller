@@ -1,0 +1,543 @@
+[
+ [
+  {
+   "run_id": "s4-F-b50-smart-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-smart-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-smart-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-smart-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b50-smart-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-frozen-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b50-smart-source-s3919008099"
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-frozen-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b50-smart-source-s3919008099"
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-frozen-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b50-smart-source-s3919008099"
+   },
+   "batch": 50
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b50-frozen-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b50-smart-source-s3919008099"
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b50-frozen-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b50-smart-source-s3919008099"
+   },
+   "batch": 50
+  },
+  {
+   "run_id": "s4-F-b200-smart-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-smart-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b200-smart-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-smart-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-smart-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-frozen-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b200-smart-source-s3919008099"
+   },
+   "batch": 200
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b200-frozen-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b200-smart-source-s3919008099"
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-frozen-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b200-smart-source-s3919008099"
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-frozen-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b200-smart-source-s3919008099"
+   },
+   "batch": 200
+  },
+  {
+   "run_id": "s4-F-b200-frozen-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b200-smart-source-s3919008099"
+   },
+   "batch": 200
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b800-smart-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-smart-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-smart-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-smart-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b800-smart-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "smart",
+    "tau": 0.2,
+    "drho": 2.0,
+    "gamma": 1.0,
+    "z": 50
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-frozen-s34534708",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 34534708,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b800-smart-source-s3919008099"
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-frozen-s2484000051",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 2484000051,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b800-smart-source-s3919008099"
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-frozen-s602697291",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 602697291,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b800-smart-source-s3919008099"
+   },
+   "batch": 800
+  }
+ ],
+ [
+  {
+   "run_id": "s4-F-b800-frozen-s1161245057",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 1161245057,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b800-smart-source-s3919008099"
+   },
+   "batch": 800
+  },
+  {
+   "run_id": "s4-F-b800-frozen-s3753680926",
+   "benchmark": "cifar100",
+   "tasks": 5,
+   "seed": 3753680926,
+   "theta": 0.0,
+   "memory": {
+    "kind": "fraction",
+    "delta": 0.1
+   },
+   "schedule": {
+    "kind": "frozen_from",
+    "source": "s4-F-b800-smart-source-s3919008099"
+   },
+   "batch": 800
+  }
+ ]
+]

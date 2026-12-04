@@ -1,0 +1,85 @@
+{
+  "start_epoch": 1794943508.0,
+  "deadline_epoch": 1794947108.0,
+  "training_deadline_epoch": 1794947078.0,
+  "analysis_reserve_seconds": 30,
+  "fault_limit": 3,
+  "faults": [],
+  "fault_definition": "training/scoring crash, invalid result or failed acceptance check only; time cap is a stop, not a fault",
+  "status": "setup",
+  "seeds": [
+    1287639410,
+    2408204020,
+    499748596,
+    70164733,
+    588332359
+  ],
+  "cell_order": [
+    [
+      0.3,
+      0.02
+    ],
+    [
+      0.3,
+      0.1
+    ],
+    [
+      0.1,
+      0.02
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.5,
+      0.02
+    ],
+    [
+      0.5,
+      0.1
+    ]
+  ],
+  "window_order": [
+    2,
+    11,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "sources_before": {
+    "research/round3/t1/code/t1_runner.py": "98d264b96e24555a510ca97150a50cc151a5d125498b844dffea0b936672f8ff",
+    "research/round3/t1/code/f4_base.py": "7eebd7429d581ed48841150dcf01145c28a46f9da39b58f673d3b0667287445b",
+    "research/hillclimb/frozen/evaluate_v2.py": "656de34e56223a4c575bfc167486db9a6e86c48504c0ee9bef9c0691d29c1368",
+    "scheduler/ramp_schedule.py": "2630a921416e6fc65b9662914cc3174ac04da48b91712132c2a826ad3c0a0ee3",
+    "research/hillclimb/attempts/H04/candidate.py": "184d9d74258a5cff49e1f36341cfb5819f7d6522837a964cb0a0036f0f0a9425"
+  },
+  "prior_stop_void": true,
+  "environment_note": "load check unavailable",
+  "setup_corrections": [
+    "Previous start queried research/round4/PROTOCOL.md, which does not exist; use the public SEEDS.json registry files instead.",
+    "Default Python and Homebrew Python lacked numpy; used the existing lane-b research virtualenv before training.",
+    "Installed matplotlib in that existing virtualenv before training; training dependencies and runner sources unchanged.",
+    "Created the missing raw/ output directory before the smoke command could launch."
+  ],
+  "planned_arms": 425,
+  "paired_intervals": "two-sided Student-t, df=4 for complete five-seed comparisons; nominal 95%, no familywise guarantee",
+  "additivity": "I=double-window2-window11+reference per seed; confidence interval excluding zero detects nonadditivity; interval including zero alone does not prove additivity; additionally report equivalence against +/-0.3 pp as an explicitly chosen practical tolerance",
+  "effect_scope": "Same static profile repeated on tasks 2-5; task1 replay-free. Measures whole-sequence perturbation, not an isolated intervention in task5.",
+  "post_hoc_discovery": true,
+  "run_limit": 145,
+  "runtime_reallocation": {
+    "utc": "2026-11-17T20:23:16.610842+00:00",
+    "reason": "Measured throughput permits finishing both b=.3 cells within the original cap, but not another complete level. No outcomes were analyzed or used for this change.",
+    "previous_training_reserve_seconds": 120,
+    "hard_deadline_unchanged": true,
+    "script_sha_after_queue_limit": "d311aff1a537ef895910cfcc57d34394b271a196062d9362f88107d2bf47d16a"
+  }
+}

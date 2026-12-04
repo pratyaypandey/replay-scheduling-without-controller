@@ -1,0 +1,100 @@
+run_id	seed	schedule	beta	lr	lr_sched	final_average_accuracy	stage_average_accuracy
+s4-W-resnet_beta0.9-base0.3-s2779546320	2779546320	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.739999999999995	49.361333333333334
+s4-W-resnet_beta0.9-base0.3-s3069716599	3069716599	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	48.269999999999996	55.78566666666667
+s4-W-resnet_beta0.9-base0.3-s3590188665	3590188665	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.95	50.864999999999995
+s4-W-resnet_beta0.9-win0-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.33	53.641
+s4-W-resnet_beta0.9-win0-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.290000000000006	55.16300000000001
+s4-W-resnet_beta0.9-win0-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.7	52.680833333333325
+s4-W-resnet_beta0.9-win1-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.260000000000005	51.16866666666666
+s4-W-resnet_beta0.9-win1-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	45.93000000000001	54.5835
+s4-W-resnet_beta0.9-win1-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.410000000000004	52.14866666666667
+s4-W-resnet_beta0.9-win2-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.31	50.481166666666674
+s4-W-resnet_beta0.9-win2-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.239999999999995	54.733000000000004
+s4-W-resnet_beta0.9-win2-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	45.35	51.535000000000004
+s4-W-resnet_beta0.9-win3-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.08	51.98266666666666
+s4-W-resnet_beta0.9-win3-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.96	55.597833333333334
+s4-W-resnet_beta0.9-win3-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	45.7	51.73833333333333
+s4-W-resnet_beta0.9-win4-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	45.5	51.526666666666664
+s4-W-resnet_beta0.9-win4-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.02	55.69816666666666
+s4-W-resnet_beta0.9-win4-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.36	52.612833333333334
+s4-W-resnet_beta0.9-win5-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	44.89	50.629666666666665
+s4-W-resnet_beta0.9-win5-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.1	54.64166666666667
+s4-W-resnet_beta0.9-win5-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.15	52.4525
+s4-W-resnet_beta0.9-win6-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	43.62	47.45816666666666
+s4-W-resnet_beta0.9-win6-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.230000000000004	53.9585
+s4-W-resnet_beta0.9-win6-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.8	53.76583333333333
+s4-W-resnet_beta0.9-win7-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.39	50.00883333333333
+s4-W-resnet_beta0.9-win7-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	48.2	56.044999999999995
+s4-W-resnet_beta0.9-win7-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	46.35	51.78916666666667
+s4-W-resnet_beta0.9-win8-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.839999999999996	52.731333333333325
+s4-W-resnet_beta0.9-win8-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.69	54.51383333333333
+s4-W-resnet_beta0.9-win8-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.8	52.90916666666667
+s4-W-resnet_beta0.9-win9-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	47.05	52.78166666666666
+s4-W-resnet_beta0.9-win9-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	48.8	55.947500000000005
+s4-W-resnet_beta0.9-win9-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.0001}	48.480000000000004	54.4335
+s4-W-resnet_beta0_eff-base0.3-s2779546320	2779546320	{"kind": "fixed", "ratio": 0.3}	0.0	1.0	{"kind": "cosine", "min": 0.001}	38.05	40.71333333333333
+s4-W-resnet_beta0_eff-base0.3-s3069716599	3069716599	{"kind": "fixed", "ratio": 0.3}	0.0	1.0	{"kind": "cosine", "min": 0.001}	35.9	43.651666666666664
+s4-W-resnet_beta0_eff-base0.3-s3590188665	3590188665	{"kind": "fixed", "ratio": 0.3}	0.0	1.0	{"kind": "cosine", "min": 0.001}	35.46	40.132000000000005
+s4-W-resnet_beta0_eff-win0-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.489999999999995	38.938833333333335
+s4-W-resnet_beta0_eff-win0-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	35.69	43.51883333333334
+s4-W-resnet_beta0_eff-win0-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.489999999999995	38.69133333333333
+s4-W-resnet_beta0_eff-win1-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	38.07000000000001	42.24733333333334
+s4-W-resnet_beta0_eff-win1-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.15	43.730000000000004
+s4-W-resnet_beta0_eff-win1-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	33.47	39.1215
+s4-W-resnet_beta0_eff-win2-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	36.3	40.881666666666675
+s4-W-resnet_beta0_eff-win2-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	33.970000000000006	42.20399999999999
+s4-W-resnet_beta0_eff-win2-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.17	39.897333333333336
+s4-W-resnet_beta0_eff-win3-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	36.32000000000001	40.47816666666667
+s4-W-resnet_beta0_eff-win3-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	33.36	41.16783333333334
+s4-W-resnet_beta0_eff-win3-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.760000000000005	39.05283333333333
+s4-W-resnet_beta0_eff-win4-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.27	40.99066666666667
+s4-W-resnet_beta0_eff-win4-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	40.160000000000004	45.68116666666667
+s4-W-resnet_beta0_eff-win4-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.68	39.91683333333333
+s4-W-resnet_beta0_eff-win5-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.62	41.33233333333334
+s4-W-resnet_beta0_eff-win5-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	33.87	42.21983333333334
+s4-W-resnet_beta0_eff-win5-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	33.769999999999996	38.15983333333334
+s4-W-resnet_beta0_eff-win6-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.24	40.522166666666664
+s4-W-resnet_beta0_eff-win6-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	36.910000000000004	43.76533333333334
+s4-W-resnet_beta0_eff-win6-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	35.410000000000004	40.08866666666666
+s4-W-resnet_beta0_eff-win7-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	40.95	42.75416666666666
+s4-W-resnet_beta0_eff-win7-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.519999999999996	44.1665
+s4-W-resnet_beta0_eff-win7-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	35.25	38.177499999999995
+s4-W-resnet_beta0_eff-win8-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	41.61	41.8045
+s4-W-resnet_beta0_eff-win8-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.15	43.85083333333334
+s4-W-resnet_beta0_eff-win8-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	38.42	40.815666666666665
+s4-W-resnet_beta0_eff-win9-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	40.97	41.979
+s4-W-resnet_beta0_eff-win9-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	34.919999999999995	41.401500000000006
+s4-W-resnet_beta0_eff-win9-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.0	1.0	{"kind": "cosine", "min": 0.001}	37.08	38.99683333333333
+s4-W-resnet_floor1e-2-base0.3-s2779546320	2779546320	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.001}	44.51	49.298666666666655
+s4-W-resnet_floor1e-2-base0.3-s3069716599	3069716599	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.71	54.06616666666666
+s4-W-resnet_floor1e-2-base0.3-s3590188665	3590188665	{"kind": "fixed", "ratio": 0.3}	0.9	0.1	{"kind": "cosine", "min": 0.001}	43.24	48.393
+s4-W-resnet_floor1e-2-win0-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	43.89	51.27133333333334
+s4-W-resnet_floor1e-2-win0-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.260000000000005	55.6845
+s4-W-resnet_floor1e-2-win0-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 0, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.22	53.831500000000005
+s4-W-resnet_floor1e-2-win1-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.83	52.034333333333336
+s4-W-resnet_floor1e-2-win1-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.019999999999996	54.818999999999996
+s4-W-resnet_floor1e-2-win1-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 1, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	44.58	50.57683333333333
+s4-W-resnet_floor1e-2-win2-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.89	51.4605
+s4-W-resnet_floor1e-2-win2-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	44.5	53.07000000000001
+s4-W-resnet_floor1e-2-win2-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	42.010000000000005	49.302
+s4-W-resnet_floor1e-2-win3-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.75	51.30083333333333
+s4-W-resnet_floor1e-2-win3-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.82	54.734833333333334
+s4-W-resnet_floor1e-2-win3-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 3, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.410000000000004	52.0495
+s4-W-resnet_floor1e-2-win4-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.269999999999996	51.98316666666666
+s4-W-resnet_floor1e-2-win4-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.260000000000005	54.579499999999996
+s4-W-resnet_floor1e-2-win4-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 4, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.98	51.78099999999999
+s4-W-resnet_floor1e-2-win5-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.879999999999995	50.956
+s4-W-resnet_floor1e-2-win5-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	48.12	55.458166666666656
+s4-W-resnet_floor1e-2-win5-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 5, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.29	51.508
+s4-W-resnet_floor1e-2-win6-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.27	50.06566666666667
+s4-W-resnet_floor1e-2-win6-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.65	55.200833333333335
+s4-W-resnet_floor1e-2-win6-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 6, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.82	50.954833333333326
+s4-W-resnet_floor1e-2-win7-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	45.629999999999995	51.09016666666666
+s4-W-resnet_floor1e-2-win7-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	48.96	56.79366666666666
+s4-W-resnet_floor1e-2-win7-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 7, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	46.37	51.3515
+s4-W-resnet_floor1e-2-win8-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	48.39	51.928
+s4-W-resnet_floor1e-2-win8-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	49.27	56.72066666666667
+s4-W-resnet_floor1e-2-win8-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 8, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	48.64	53.78966666666666
+s4-W-resnet_floor1e-2-win9-s2779546320	2779546320	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	47.589999999999996	52.813833333333335
+s4-W-resnet_floor1e-2-win9-s3069716599	3069716599	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	51.510000000000005	58.706166666666675
+s4-W-resnet_floor1e-2-win9-s3590188665	3590188665	{"kind": "window", "base": 0.3, "bump": 0.3, "window": 9, "windows": 10}	0.9	0.1	{"kind": "cosine", "min": 0.001}	44.36	49.18866666666666

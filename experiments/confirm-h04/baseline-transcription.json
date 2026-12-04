@@ -1,0 +1,391 @@
+{
+  "authorization": "User allowed the exact historical H04 score and baseline-selection files on 2026-11-17",
+  "archive_commit": "6e7870fc9e8ecb7f1b35f21a5a077852b7035cb8",
+  "score_config_sha256": "5976bfbae4d910776039734a7c1bc00809cb84dfdf7133ee95252779d6a359a4",
+  "selection_path": "research/hillclimb/baseline/selections.json",
+  "selection_sha256": "5f62f1c097a6934afa2f9a5683d72933c3f778caabd9ac9f4e8996b159e3d986",
+  "source_sha256": {
+    "research/round3/t4/selection.json": "1f664729dff56ae26fd3c7159cbde6887f10041c59ff60d5cd5255ebcec92e29",
+    "research/round3/t5/selection.json": "f4240961edde5d5e948171516112cf40f80d3a74130bec3a317c77a77f80ac19",
+    "research/round2/a_smart/artifacts/selections.json": "a6d847a450f29fb99ff1f3d9297b0a43ad1d2546643612bb2c03f0e8590205d5"
+  },
+  "selected_cells": {
+    "rot5/0.02": {
+      "fixed": 0.6,
+      "smart": [
+        1000.0,
+        4.0
+      ]
+    },
+    "hetero10/0.02": {
+      "fixed": 0.3,
+      "smart": [
+        10.0,
+        4.0
+      ]
+    },
+    "perm5/0.02": {
+      "fixed": 0.1,
+      "smart": [
+        100,
+        4
+      ]
+    },
+    "rot5/0.10": {
+      "fixed": 0.5,
+      "smart": [
+        1000.0,
+        0.0
+      ]
+    },
+    "hetero10/0.10": {
+      "fixed": 0.3,
+      "smart": [
+        100.0,
+        0.5
+      ]
+    },
+    "perm5/0.10": {
+      "fixed": 0.1,
+      "smart": [
+        1000,
+        4
+      ]
+    }
+  },
+  "historical_configuration_budgets": {
+    "rot5/0.02": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    },
+    "hetero10/0.02": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    },
+    "perm5/0.02": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    },
+    "rot5/0.10": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    },
+    "hetero10/0.10": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    },
+    "perm5/0.10": {
+      "fixed_configurations": 9,
+      "smart_configurations": 20,
+      "calibration_seeds": 2
+    }
+  },
+  "changes": [
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s2896159176_fixed.json",
+      "before_sha256": "f4942bb8836ef1018c7e608b5aaf619d066d275423498807baa5f78287199cfd",
+      "after_sha256": "9e106e654619e3b51b85768a92d24ed2d04da72d863fc8dec84094417026859e",
+      "parameter": 0.6
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s2896159176_smart.json",
+      "before_sha256": "9d345d1d69719fbca765d4b4f5a66ccd8739a8c078c95f826d768b64c0d33f1e",
+      "after_sha256": "b1d5da8414ce15ae9ade9569d14b97fac0606aef2944776a5f1c3dc440060c3a",
+      "parameter": [
+        1000.0,
+        4.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s1144656215_fixed.json",
+      "before_sha256": "67ccf67894f6ab737ab5d7edec45bceb357c143868605408f35051a8a5cef32d",
+      "after_sha256": "ad410132aa56869413c3ee2bf9f513622baddf8d90194ecde169727f1a2998eb",
+      "parameter": 0.6
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s1144656215_smart.json",
+      "before_sha256": "3f7c65ad4253d0cfe2246142e75af17a5d0d9e283da8918728852182bc314db8",
+      "after_sha256": "1f40b66fdee6f93e13a4a35f71c096b23d5588c3dc3c9fcf9b25a44209a09f95",
+      "parameter": [
+        1000.0,
+        4.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s4233995951_fixed.json",
+      "before_sha256": "4f295eb45a47544a822da7b4da5cc710fa33e52e72fdec6d64a8d01e34287765",
+      "after_sha256": "62f44cef25bf8c709f41127b1086bff5f4b41c84f5678c2bccd59c125a0d8cf2",
+      "parameter": 0.6
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s4233995951_smart.json",
+      "before_sha256": "49d36004ab358f91aa387d976a2a66812ab58963deb4d4c3a1c5c36113df6923",
+      "after_sha256": "e3015732bf2d174dbfadd602641a7dda154acc51783599a4115117e2b6743558",
+      "parameter": [
+        1000.0,
+        4.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s123551664_fixed.json",
+      "before_sha256": "b1cc94ad2e0beef72702c874958d631a73fbb1c6237902263551f836cef6dcf1",
+      "after_sha256": "d906bea370c54fb53ae75962d21da069531dca195e09c23b3f58aebb70adf293",
+      "parameter": 0.6
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s123551664_smart.json",
+      "before_sha256": "8e5f06151c97097df7de11d8524ae01054a6a6a782a1ddc52c9cf3b353f811e7",
+      "after_sha256": "7bc219161f4d6802bd41d21277bd9f137366c2d0f67a6b1ab8196b15632cec67",
+      "parameter": [
+        1000.0,
+        4.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s3826667111_fixed.json",
+      "before_sha256": "4686bf3deeba82b4692ed12633ca48c6b9983c4773d9a110d4a46e3788288f55",
+      "after_sha256": "043c178274ef14c685e7910f1e577feb6cd0d5fd3668cf8f23ecb0cd747c888c",
+      "parameter": 0.6
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.02_s3826667111_smart.json",
+      "before_sha256": "23ff02c7906088cc2a89c84587205ecd2f53f0177033c2f4633219bd88dfd7b3",
+      "after_sha256": "8bda0094decdfbcb21ff8413de3c5c471082171a96fb63b01e9c5f19a49a21e2",
+      "parameter": [
+        1000.0,
+        4.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s2896159176_fixed.json",
+      "before_sha256": "6eafa881d192d5bfe598834619343fb1a3ad2579facff39a80ffad2b8048f23b",
+      "after_sha256": "1bda556bb6ebabda8c9028a4acc5e1caea61573ce7244e826e93a0af4eed7286",
+      "parameter": 0.5
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s2896159176_smart.json",
+      "before_sha256": "bbc304cb65ff47c98e1cd741542f9d62e199652aa257488fed5254cbd0735b13",
+      "after_sha256": "7ad0306d582aa70aa6a234b4fd12d9120850b4a9ba1b15745acefb8b4aca99b1",
+      "parameter": [
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s1144656215_fixed.json",
+      "before_sha256": "ac829799a968ded1d3305e1e06c7d5c262faf1e60c369413fdc94c20034791ec",
+      "after_sha256": "21b59353f739337fa49a0a083ed2e3a86c757b27bcba3060d53852ba6130461c",
+      "parameter": 0.5
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s1144656215_smart.json",
+      "before_sha256": "3e6498739fca76d0b0736f051979c9b87d3a98db131eabfff8ef0f4a71fa12e5",
+      "after_sha256": "9e6bea304617d6cc2137d2be3032d91ac1c4db576e27c04ca8937e7a02c0ba68",
+      "parameter": [
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s4233995951_fixed.json",
+      "before_sha256": "2c90e45542c8015561aa8594a5b961c218e71bb5c98aacf4c145a0f6abbec195",
+      "after_sha256": "fa2850117853d0eeca5fd6a5514d808fcb0199e7153f343f12fdfdbe4d4bb97c",
+      "parameter": 0.5
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s4233995951_smart.json",
+      "before_sha256": "a8d822eef734326f6b180603f9f71d1cac1eace303fb984925cdbe14ae7b197b",
+      "after_sha256": "ee59a15699f2b9a9e5f042bdf506b9602ef1dcd1eeff6acfed36fcb8ead594bb",
+      "parameter": [
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s123551664_fixed.json",
+      "before_sha256": "ee07f2d376c2b7e65c8d44980b8d91da2085432c609864d8f1cd170d9ac77438",
+      "after_sha256": "40ec941ce4b488ba25bc34ed0370ef44bb06000e449ab7bdb270b76291ef6ba6",
+      "parameter": 0.5
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s123551664_smart.json",
+      "before_sha256": "25238c1e20ce59594073d091ffb8779ec039b7be89886b7277d72f4f58249834",
+      "after_sha256": "f4776fe72535f479cb929f41ff725a2b61a33d319aac403c386705de26742f42",
+      "parameter": [
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s3826667111_fixed.json",
+      "before_sha256": "ed09525d5ae29ddc3410433a9e9a41a7e92ead9d35e5b6a421101228601b8d52",
+      "after_sha256": "0b560cc5ef315dfe8295737c6c22c2e83286a8a230369608770a76fd0e710a50",
+      "parameter": 0.5
+    },
+    {
+      "config": "results/confirm-h04/configs/rot5_b0.10_s3826667111_smart.json",
+      "before_sha256": "50405a24db10c863c5c5ec1e9bad6e00eb7fe760bc61048b5ac0f39f59cb7922",
+      "after_sha256": "022245662fbf3e1aed57db071bb083c40e671422843eac9c81f4b2d9049cda31",
+      "parameter": [
+        1000.0,
+        0.0
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s2896159176_fixed.json",
+      "before_sha256": "2f10c3d8e6ffd6ab59ca86227d754dbb4f092fe9e8004d06456356cf518d4b13",
+      "after_sha256": "b8e5ecbacfbc130ed8f4df1459cd398857a67c97c49a5a2ac042bf8ae7f759fa",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s2896159176_smart.json",
+      "before_sha256": "5b0afe0d0a57e616831a818a2ca7a592443d07d4f206cbca881ff20cfc3de3d5",
+      "after_sha256": "58fed9a64e86bb1018042beb24a264c5c02487ede0cefaf25196025a793b49f3",
+      "parameter": [
+        100,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s1144656215_fixed.json",
+      "before_sha256": "404a66e25466252939dd13968152bbc1b2a7c5ea0cc8c1c8032d2294c86964d8",
+      "after_sha256": "694d64455ba82fbc7449011c72f8076e00aa8797918cba17caead5d6cf443aca",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s1144656215_smart.json",
+      "before_sha256": "01abaa7986dcb359a145388198a08553606a15256fd17094a2f442acbdba87e0",
+      "after_sha256": "19488ab572e2233961a10eb8320b75c412f4e156ad758f806cdce7544771c590",
+      "parameter": [
+        100,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s4233995951_fixed.json",
+      "before_sha256": "ce0dadbcbab08e9262d15139cce321598c52438325fa4e690145d9b4a4a7a791",
+      "after_sha256": "d4b1720e00160a974b3584093bfe5ebad0d2256f18283ed1fa8466d5e223a1b7",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s4233995951_smart.json",
+      "before_sha256": "bc4b126c237995f8ed3d2204bab72a9076c4daf61b2bf4fa3896b585bac84de8",
+      "after_sha256": "09b4f100d56bab9ead0f04c2c640afa36a0cdceb301db92c0c65c94ed104e378",
+      "parameter": [
+        100,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s123551664_fixed.json",
+      "before_sha256": "e260001f5505ab537a4ecc85a1ec27d52445a3f4d0e24394c97a6e803be86459",
+      "after_sha256": "6b6db92fdc15dcd71ad159a21541cb7f0b9170662a344ff1adafaacf0894d0ee",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s123551664_smart.json",
+      "before_sha256": "0332d2bf56a8e6051185101caa6d3c244dd4be88a0f6d51a5dc0190b875d6d14",
+      "after_sha256": "0decb2cdcad96530d8e62cfc2b3add69be0f22387e731d38aea04c85182de63b",
+      "parameter": [
+        100,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s3826667111_fixed.json",
+      "before_sha256": "5a62d6afed16744e85eedfcd6652cbc052304b20ac018ced9f598090e07c4425",
+      "after_sha256": "5b584a5419959e3c91bb32749dc12469dde2258daabc8036519a4903a041205a",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.02_s3826667111_smart.json",
+      "before_sha256": "db32f6ccea98946b1016c707d400566a282431793bca5e022a6295ee144145a3",
+      "after_sha256": "b4f665aeea090eb73fc1bac2b50a7aa8d9611d4d50def990487f0ea56d8d6c12",
+      "parameter": [
+        100,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s2896159176_fixed.json",
+      "before_sha256": "e163a0ad508d4e389f711f4488ae36a7be58d2f69360dc7574ff6618085a659a",
+      "after_sha256": "dbc1f6267515dbf880e7e139232eb04e85ac7a9ad1797293a1ed554c03a5c757",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s2896159176_smart.json",
+      "before_sha256": "a58ff9d84f88ae5ebd7cb7840b6803866934948976fda2b3f632a392a6e52d47",
+      "after_sha256": "13070cf0ecc11952158e1cf7ac62927ba9ae5840623c925545cb338848e89592",
+      "parameter": [
+        1000,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s1144656215_fixed.json",
+      "before_sha256": "7d16b8ca397c98d0b8e12f4577d21b28f793f614985d2ab81bc824efb55d694a",
+      "after_sha256": "98e0ed2fee7fafb55ad2f1d521587bd624120c2c8cf3c710141154674d763163",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s1144656215_smart.json",
+      "before_sha256": "4b6bb1e094b288f84c69667c091ef2249ff3b0ead2ab3d125440ce6209b8c59c",
+      "after_sha256": "b278b9534c28d7b88e415bd512d4649fc46c9715804791b9265a0625d338fc5c",
+      "parameter": [
+        1000,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s4233995951_fixed.json",
+      "before_sha256": "473839b0836887d966a3a63fef16e15ce4887077eaecc496b77e330b8aec1dd5",
+      "after_sha256": "be84405e90cf1cd4e290666036083af94df14ca70e2c2910c3fde62483c8e3ae",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s4233995951_smart.json",
+      "before_sha256": "9b59a0bccf56837240d14bac98c5bfec58e09874b6d143e077ee0e56376c9780",
+      "after_sha256": "9c206557976f02ad5162cb7bc8a1b790a23d0cd95b9dfdde364f462004a65e25",
+      "parameter": [
+        1000,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s123551664_fixed.json",
+      "before_sha256": "18553ce587e582766bc2d914391d5ec2d7301ced6dd99aa849e53e79aba804ae",
+      "after_sha256": "3721568c6c0ffa88f77344f3223c5a57ef607073390825bb9ba1cba708b498f3",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s123551664_smart.json",
+      "before_sha256": "8ac82e38670fb5a4f2ea6dc24b69c9044241e790125e5301fe5a4ddb4de2152c",
+      "after_sha256": "1cff288c9a7969a21cebf3c593f8daefb86c0b7c3b8c470190bc14ec958b5bbc",
+      "parameter": [
+        1000,
+        4
+      ]
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s3826667111_fixed.json",
+      "before_sha256": "ec876a46195e15ce821d51d643a5d7abe2f37c3d9494b29ae1a7a30c76ea66f7",
+      "after_sha256": "670f16f7211e7da6ab1a2be1d637e2f0881655582306b83fcc8f672761f91265",
+      "parameter": 0.1
+    },
+    {
+      "config": "results/confirm-h04/configs/perm5_b0.10_s3826667111_smart.json",
+      "before_sha256": "d457f362388d82075c21fed2bbed6f83e1d3f3082eef5626a3ade5e84f437806",
+      "after_sha256": "a06ee70f86b30cd153120e1b935dc86cf1450ae0189246b5bf88989dd2d1460f",
+      "parameter": [
+        1000,
+        4
+      ]
+    }
+  ],
+  "rule": "Literal transcription of archived selections; parameter is the only changed config field; no calibration or tuning."
+}

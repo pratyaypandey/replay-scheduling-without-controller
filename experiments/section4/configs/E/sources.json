@@ -1,0 +1,38 @@
+[
+ {
+  "run_id": "s4-E-rot5-smart-source-s3716357879",
+  "benchmark": "rmnist",
+  "tasks": 5,
+  "seed": 3716357879,
+  "theta": 0.0,
+  "memory": {
+   "kind": "fraction",
+   "delta": 0.02
+  },
+  "schedule": {
+   "kind": "smart",
+   "tau": 0.2,
+   "drho": 2.0,
+   "gamma": 1.0,
+   "z": 50
+  }
+ },
+ {
+  "run_id": "s4-E-perm5-smart-source-s3716357879",
+  "benchmark": "pmnist",
+  "tasks": 5,
+  "seed": 3716357879,
+  "theta": 0.0,
+  "memory": {
+   "kind": "fraction",
+   "delta": 0.02
+  },
+  "schedule": {
+   "kind": "smart",
+   "tau": 0.2,
+   "drho": 2.0,
+   "gamma": 1.0,
+   "z": 50
+  }
+ }
+]

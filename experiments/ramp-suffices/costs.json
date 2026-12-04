@@ -1,0 +1,2081 @@
+{
+ "cifar100-t5-lim-th0-smart-s1548469598-p1": {
+  "dollars": 0.07381157805522283,
+  "pack_seconds": 416.818323135376,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp-s1548469598-p1": {
+  "dollars": 0.07381157805522283,
+  "pack_seconds": 416.818323135376,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-union-s1548469598-p1": {
+  "dollars": 0.07381157805522283,
+  "pack_seconds": 416.818323135376,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart-s4117124958-p1": {
+  "dollars": 0.07381157805522283,
+  "pack_seconds": 416.818323135376,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp-s4117124958-p1": {
+  "dollars": 0.07308791072914997,
+  "pack_seconds": 412.73173117637634,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-union-s4117124958-p1": {
+  "dollars": 0.07308791072914997,
+  "pack_seconds": 412.73173117637634,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart-s3031821267-p1": {
+  "dollars": 0.07308791072914997,
+  "pack_seconds": 412.73173117637634,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp-s3031821267-p1": {
+  "dollars": 0.07308791072914997,
+  "pack_seconds": 412.73173117637634,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-union-s3031821267-p1": {
+  "dollars": 0.06898673949639002,
+  "pack_seconds": 97.39304399490356,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-smart-s1548469598-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-ramp-s1548469598-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-union-s1548469598-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-smart-s4117124958-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-ramp-s4117124958-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-union-s4117124958-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-smart-s3031821267-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-ramp-s3031821267-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "rmnist-t5-lim-th0-union-s3031821267-p1": {
+  "dollars": 0.003515677956519303,
+  "pack_seconds": 44.669790506362915,
+  "pack_runs": 9,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0.2-union-s1548469598-p1": {
+  "dollars": 1.3708668659726777,
+  "pack_seconds": 1935.3414578437805,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0.2-smart-s4117124958-p1": {
+  "dollars": 1.3825757620334624,
+  "pack_seconds": 1951.8716640472412,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0.2-smart-s3031821267-p1": {
+  "dollars": 1.3802235707044601,
+  "pack_seconds": 1948.5509233474731,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0.2-ramp-s3031821267-p1": {
+  "dollars": 1.3749828887085118,
+  "pack_seconds": 1941.1523134708405,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-ramp-s1548469598-p1": {
+  "dollars": 0.6601924642423788,
+  "pack_seconds": 932.0364201068878,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-union-s1548469598-p1": {
+  "dollars": 0.6660226717690626,
+  "pack_seconds": 940.2673013210297,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-ramp-s4117124958-p1": {
+  "dollars": 0.7132196649213631,
+  "pack_seconds": 1006.8983504772186,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-union-s4117124958-p1": {
+  "dollars": 0.7303459601799647,
+  "pack_seconds": 1031.0766496658325,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-union-s3031821267-p1": {
+  "dollars": 0.7311720635493596,
+  "pack_seconds": 1032.2429132461548,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.07202987920492887,
+  "pack_seconds": 406.7569649219513,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.6-s1548469598-p1": {
+  "dollars": 0.07202987920492887,
+  "pack_seconds": 406.7569649219513,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.7-s1548469598-p1": {
+  "dollars": 0.07202987920492887,
+  "pack_seconds": 406.7569649219513,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.8-s1548469598-p1": {
+  "dollars": 0.07202987920492887,
+  "pack_seconds": 406.7569649219513,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.8-s4117124958-p1": {
+  "dollars": 0.07289839467406273,
+  "pack_seconds": 411.6615228652954,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_d3-s4117124958-p1": {
+  "dollars": 0.07289839467406273,
+  "pack_seconds": 411.6615228652954,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.07289839467406273,
+  "pack_seconds": 411.6615228652954,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.6-s3031821267-p1": {
+  "dollars": 0.07289839467406273,
+  "pack_seconds": 411.6615228652954,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.5-s1821027904-p1": {
+  "dollars": 0.0673636805290977,
+  "pack_seconds": 380.4066665172577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.6-s1821027904-p1": {
+  "dollars": 0.0673636805290977,
+  "pack_seconds": 380.4066665172577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.7-s1821027904-p1": {
+  "dollars": 0.0673636805290977,
+  "pack_seconds": 380.4066665172577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-fixed0.8-s1821027904-p1": {
+  "dollars": 0.0673636805290977,
+  "pack_seconds": 380.4066665172577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart-s1821027904-p1": {
+  "dollars": 0.0695069199303786,
+  "pack_seconds": 294.3822491168976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp-s1821027904-p1": {
+  "dollars": 0.0695069199303786,
+  "pack_seconds": 294.3822491168976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-union-s1821027904-p1": {
+  "dollars": 0.0695069199303786,
+  "pack_seconds": 294.3822491168976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.7291599884231885,
+  "pack_seconds": 1029.4023365974426,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.8-s3031821267-p1": {
+  "dollars": 0.7321975606282551,
+  "pack_seconds": 1033.690673828125,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-smart-s132157976-p1": {
+  "dollars": 0.731992463171482,
+  "pack_seconds": 1033.4011244773865,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-smart-s1821027904-p1": {
+  "dollars": 0.7316356952488422,
+  "pack_seconds": 1032.8974521160126,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.7-s1548469598-p1": {
+  "dollars": 0.7324760812918345,
+  "pack_seconds": 1034.0838794708252,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.6-s4117124958-p1": {
+  "dollars": 0.7325630787213643,
+  "pack_seconds": 1034.206699371338,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.7-s4117124958-p1": {
+  "dollars": 0.7293254921734332,
+  "pack_seconds": 1029.6359889507294,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.6-s3031821267-p1": {
+  "dollars": 0.7299931109448273,
+  "pack_seconds": 1030.578509569168,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0-fixed0.7-s3031821267-p1": {
+  "dollars": 0.7275432927211125,
+  "pack_seconds": 1027.1199426651,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-k200-th0-smart-s3031821267-p1": {
+  "dollars": 0.07384135849277178,
+  "pack_seconds": 416.98649501800537,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-k500-th0-ramp-s1548469598-p1": {
+  "dollars": 0.07384135849277178,
+  "pack_seconds": 416.98649501800537,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-k500-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.07384135849277178,
+  "pack_seconds": 416.98649501800537,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-k500-th0-smart-s1548469598-p1": {
+  "dollars": 0.07384135849277178,
+  "pack_seconds": 416.98649501800537,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-frozen_s0-s3031821267-p1": {
+  "dollars": 0.07207857628001106,
+  "pack_seconds": 305.2739701271057,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-frozen_s0-s132157976-p1": {
+  "dollars": 0.07207857628001106,
+  "pack_seconds": 305.2739701271057,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-frozen_s0-s1821027904-p1": {
+  "dollars": 0.07207857628001106,
+  "pack_seconds": 305.2739701271057,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.5-s4117124958-p1": {
+  "dollars": 0.09947831002622842,
+  "pack_seconds": 561.7598683834076,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.6-s4117124958-p1": {
+  "dollars": 0.09947831002622842,
+  "pack_seconds": 561.7598683834076,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.7-s4117124958-p1": {
+  "dollars": 0.09947831002622842,
+  "pack_seconds": 561.7598683834076,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.8-s4117124958-p1": {
+  "dollars": 0.09947831002622842,
+  "pack_seconds": 561.7598683834076,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.5-s3031821267-p1": {
+  "dollars": 0.10152031133323908,
+  "pack_seconds": 573.2911698818207,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.6-s3031821267-p1": {
+  "dollars": 0.10152031133323908,
+  "pack_seconds": 573.2911698818207,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.7-s3031821267-p1": {
+  "dollars": 0.10152031133323908,
+  "pack_seconds": 573.2911698818207,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.8-s3031821267-p1": {
+  "dollars": 0.10152031133323908,
+  "pack_seconds": 573.2911698818207,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.7-s1548469598-p1": {
+  "dollars": 0.07303084965546926,
+  "pack_seconds": 412.4095039367676,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.9-s1548469598-p1": {
+  "dollars": 0.07303084965546926,
+  "pack_seconds": 412.4095039367676,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.7-s1548469598-p1": {
+  "dollars": 0.07303084965546926,
+  "pack_seconds": 412.4095039367676,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.9-s1548469598-p1": {
+  "dollars": 0.07303084965546926,
+  "pack_seconds": 412.4095039367676,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.7-s3031821267-p1": {
+  "dollars": 0.07248991823941468,
+  "pack_seconds": 409.3548324108124,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.9-s3031821267-p1": {
+  "dollars": 0.07248991823941468,
+  "pack_seconds": 409.3548324108124,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.7-s3031821267-p1": {
+  "dollars": 0.07248991823941468,
+  "pack_seconds": 409.3548324108124,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.9-s3031821267-p1": {
+  "dollars": 0.07248991823941468,
+  "pack_seconds": 409.3548324108124,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-base0.3-s1821027904-p1": {
+  "dollars": 0.07187328948080539,
+  "pack_seconds": 405.87269353866577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win0-s1548469598-p1": {
+  "dollars": 0.07187328948080539,
+  "pack_seconds": 405.87269353866577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win1-s1548469598-p1": {
+  "dollars": 0.07187328948080539,
+  "pack_seconds": 405.87269353866577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win2-s1548469598-p1": {
+  "dollars": 0.07187328948080539,
+  "pack_seconds": 405.87269353866577,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win7-s1548469598-p1": {
+  "dollars": 0.07231270419309536,
+  "pack_seconds": 408.3540942668915,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win8-s1548469598-p1": {
+  "dollars": 0.07231270419309536,
+  "pack_seconds": 408.3540942668915,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win9-s1548469598-p1": {
+  "dollars": 0.07231270419309536,
+  "pack_seconds": 408.3540942668915,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win0-s4117124958-p1": {
+  "dollars": 0.07231270419309536,
+  "pack_seconds": 408.3540942668915,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win5-s4117124958-p1": {
+  "dollars": 0.0732092809031407,
+  "pack_seconds": 413.417115688324,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win6-s4117124958-p1": {
+  "dollars": 0.0732092809031407,
+  "pack_seconds": 413.417115688324,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win7-s4117124958-p1": {
+  "dollars": 0.0732092809031407,
+  "pack_seconds": 413.417115688324,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win8-s4117124958-p1": {
+  "dollars": 0.0732092809031407,
+  "pack_seconds": 413.417115688324,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win3-s3031821267-p1": {
+  "dollars": 0.07196113561590511,
+  "pack_seconds": 406.36876583099365,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win4-s3031821267-p1": {
+  "dollars": 0.07196113561590511,
+  "pack_seconds": 406.36876583099365,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win5-s3031821267-p1": {
+  "dollars": 0.07196113561590511,
+  "pack_seconds": 406.36876583099365,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win6-s3031821267-p1": {
+  "dollars": 0.07196113561590511,
+  "pack_seconds": 406.36876583099365,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win1-s132157976-p1": {
+  "dollars": 0.07316803120325008,
+  "pack_seconds": 413.18417620658875,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win2-s132157976-p1": {
+  "dollars": 0.07316803120325008,
+  "pack_seconds": 413.18417620658875,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win3-s132157976-p1": {
+  "dollars": 0.07316803120325008,
+  "pack_seconds": 413.18417620658875,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win4-s132157976-p1": {
+  "dollars": 0.07316803120325008,
+  "pack_seconds": 413.18417620658875,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win9-s132157976-p1": {
+  "dollars": 0.07186079224695761,
+  "pack_seconds": 405.802120923996,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win0-s1821027904-p1": {
+  "dollars": 0.07186079224695761,
+  "pack_seconds": 405.802120923996,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win1-s1821027904-p1": {
+  "dollars": 0.07186079224695761,
+  "pack_seconds": 405.802120923996,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win2-s1821027904-p1": {
+  "dollars": 0.07186079224695761,
+  "pack_seconds": 405.802120923996,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win7-s1821027904-p1": {
+  "dollars": 0.07289566703968577,
+  "pack_seconds": 308.73458981513977,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win8-s1821027904-p1": {
+  "dollars": 0.07289566703968577,
+  "pack_seconds": 308.73458981513977,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-win9-s1821027904-p1": {
+  "dollars": 0.07289566703968577,
+  "pack_seconds": 308.73458981513977,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g0.1_d0-s1833488393-p1": {
+  "dollars": 0.06708373456199963,
+  "pack_seconds": 378.825795173645,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g0.1_d0.5-s1833488393-p1": {
+  "dollars": 0.06708373456199963,
+  "pack_seconds": 378.825795173645,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g0.1_d2-s1833488393-p1": {
+  "dollars": 0.06708373456199963,
+  "pack_seconds": 378.825795173645,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g0.1_d4-s1833488393-p1": {
+  "dollars": 0.06708373456199963,
+  "pack_seconds": 378.825795173645,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1_d0-s1833488393-p1": {
+  "dollars": 0.07392301501333713,
+  "pack_seconds": 417.44761419296265,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1_d0.5-s1833488393-p1": {
+  "dollars": 0.07392301501333713,
+  "pack_seconds": 417.44761419296265,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1_d2-s1833488393-p1": {
+  "dollars": 0.07392301501333713,
+  "pack_seconds": 417.44761419296265,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1_d4-s1833488393-p1": {
+  "dollars": 0.07392301501333713,
+  "pack_seconds": 417.44761419296265,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g10_d0-s1833488393-p1": {
+  "dollars": 0.07527696338544289,
+  "pack_seconds": 425.09344029426575,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g10_d0.5-s1833488393-p1": {
+  "dollars": 0.07527696338544289,
+  "pack_seconds": 425.09344029426575,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g10_d2-s1833488393-p1": {
+  "dollars": 0.07527696338544289,
+  "pack_seconds": 425.09344029426575,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g10_d4-s1833488393-p1": {
+  "dollars": 0.07527696338544289,
+  "pack_seconds": 425.09344029426575,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g100_d0-s1833488393-p1": {
+  "dollars": 0.07957600199182828,
+  "pack_seconds": 449.37036418914795,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g100_d0.5-s1833488393-p1": {
+  "dollars": 0.07957600199182828,
+  "pack_seconds": 449.37036418914795,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g100_d2-s1833488393-p1": {
+  "dollars": 0.07957600199182828,
+  "pack_seconds": 449.37036418914795,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g100_d4-s1833488393-p1": {
+  "dollars": 0.07957600199182828,
+  "pack_seconds": 449.37036418914795,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1000_d0-s1833488393-p1": {
+  "dollars": 0.08042293115705251,
+  "pack_seconds": 454.15302300453186,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1000_d0.5-s1833488393-p1": {
+  "dollars": 0.08042293115705251,
+  "pack_seconds": 454.15302300453186,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1000_d2-s1833488393-p1": {
+  "dollars": 0.08042293115705251,
+  "pack_seconds": 454.15302300453186,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-sel_g1000_d4-s1833488393-p1": {
+  "dollars": 0.08042293115705251,
+  "pack_seconds": 454.15302300453186,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_tuned-s1548469598-p1": {
+  "dollars": 0.15153091970582802,
+  "pack_seconds": 855.704017162323,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_tuned-s4117124958-p1": {
+  "dollars": 0.15153091970582802,
+  "pack_seconds": 855.704017162323,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_tuned-s3031821267-p1": {
+  "dollars": 0.15153091970582802,
+  "pack_seconds": 855.704017162323,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_tuned-s132157976-p1": {
+  "dollars": 0.15153091970582802,
+  "pack_seconds": 855.704017162323,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "cifar100-t5-lim-th0-smart_tuned-s1821027904-p1": {
+  "dollars": 0.3438798900643984,
+  "pack_seconds": 485.47749185562134,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-A"
+ },
+ "tiny-t10-lim-th0.2-smart-s1548469598-p1": {
+  "dollars": 1.3830913768013318,
+  "pack_seconds": 1952.5995907783508,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.2-ramp-s1548469598-p1": {
+  "dollars": 1.3784915096461772,
+  "pack_seconds": 1946.1056606769562,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.2-ramp-s4117124958-p1": {
+  "dollars": 1.3771260853409766,
+  "pack_seconds": 1944.17800283432,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.2-union-s4117124958-p1": {
+  "dollars": 1.3792996747692425,
+  "pack_seconds": 1947.2465996742249,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.2-union-s3031821267-p1": {
+  "dollars": 1.377395281980435,
+  "pack_seconds": 1944.5580451488495,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-smart-s1548469598-p1": {
+  "dollars": 0.7335611443122227,
+  "pack_seconds": 1035.6157331466675,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-smart-s4117124958-p1": {
+  "dollars": 0.7357770715753237,
+  "pack_seconds": 1038.7441010475159,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-smart-s3031821267-p1": {
+  "dollars": 0.6677703376611073,
+  "pack_seconds": 942.7345943450928,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-ramp-s3031821267-p1": {
+  "dollars": 0.7057973635991414,
+  "pack_seconds": 996.419807434082,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-smart_d3-s1548469598-p1": {
+  "dollars": 0.06573545367022354,
+  "pack_seconds": 371.2119736671448,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.06573545367022354,
+  "pack_seconds": 371.2119736671448,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.6-s4117124958-p1": {
+  "dollars": 0.06573545367022354,
+  "pack_seconds": 371.2119736671448,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.7-s4117124958-p1": {
+  "dollars": 0.06573545367022354,
+  "pack_seconds": 371.2119736671448,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.7-s3031821267-p1": {
+  "dollars": 0.06483783319840829,
+  "pack_seconds": 366.14305806159973,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.8-s3031821267-p1": {
+  "dollars": 0.06483783319840829,
+  "pack_seconds": 366.14305806159973,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-smart_d3-s3031821267-p1": {
+  "dollars": 0.06483783319840829,
+  "pack_seconds": 366.14305806159973,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.5-s132157976-p1": {
+  "dollars": 0.06483783319840829,
+  "pack_seconds": 366.14305806159973,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.6-s132157976-p1": {
+  "dollars": 0.06469520797828833,
+  "pack_seconds": 365.3376450538635,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.7-s132157976-p1": {
+  "dollars": 0.06469520797828833,
+  "pack_seconds": 365.3376450538635,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-fixed0.8-s132157976-p1": {
+  "dollars": 0.06469520797828833,
+  "pack_seconds": 365.3376450538635,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-smart_d3-s132157976-p1": {
+  "dollars": 0.06469520797828833,
+  "pack_seconds": 365.3376450538635,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-smart_d3-s1821027904-p1": {
+  "dollars": 0.06704483828693628,
+  "pack_seconds": 378.60614562034607,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-smart-s132157976-p1": {
+  "dollars": 0.06704483828693628,
+  "pack_seconds": 378.60614562034607,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-ramp-s132157976-p1": {
+  "dollars": 0.06704483828693628,
+  "pack_seconds": 378.60614562034607,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-union-s132157976-p1": {
+  "dollars": 0.06704483828693628,
+  "pack_seconds": 378.60614562034607,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.5-s1548469598-p1": {
+  "dollars": 0.09917631135135888,
+  "pack_seconds": 560.0544641017914,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.6-s1548469598-p1": {
+  "dollars": 0.09917631135135888,
+  "pack_seconds": 560.0544641017914,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.7-s1548469598-p1": {
+  "dollars": 0.09917631135135888,
+  "pack_seconds": 560.0544641017914,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-fixed0.8-s1548469598-p1": {
+  "dollars": 0.09917631135135888,
+  "pack_seconds": 560.0544641017914,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart_d3-s1548469598-p1": {
+  "dollars": 0.10101521342992782,
+  "pack_seconds": 570.4388523101807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart-s1548469598-p1": {
+  "dollars": 0.10101521342992782,
+  "pack_seconds": 570.4388523101807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-ramp-s1548469598-p1": {
+  "dollars": 0.10101521342992782,
+  "pack_seconds": 570.4388523101807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-union-s1548469598-p1": {
+  "dollars": 0.10101521342992782,
+  "pack_seconds": 570.4388523101807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart_d3-s4117124958-p1": {
+  "dollars": 0.0936496461033821,
+  "pack_seconds": 528.8450603485107,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart-s4117124958-p1": {
+  "dollars": 0.0936496461033821,
+  "pack_seconds": 528.8450603485107,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-ramp-s4117124958-p1": {
+  "dollars": 0.0936496461033821,
+  "pack_seconds": 528.8450603485107,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-union-s4117124958-p1": {
+  "dollars": 0.0936496461033821,
+  "pack_seconds": 528.8450603485107,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart_d3-s3031821267-p1": {
+  "dollars": 0.09103110359112421,
+  "pack_seconds": 514.0579967498779,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-smart-s3031821267-p1": {
+  "dollars": 0.09103110359112421,
+  "pack_seconds": 514.0579967498779,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-ramp-s3031821267-p1": {
+  "dollars": 0.09103110359112421,
+  "pack_seconds": 514.0579967498779,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0.2-union-s3031821267-p1": {
+  "dollars": 0.09103110359112421,
+  "pack_seconds": 514.0579967498779,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.7-s4117124958-p1": {
+  "dollars": 0.06609643624226251,
+  "pack_seconds": 373.2504634857178,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.9-s4117124958-p1": {
+  "dollars": 0.06609643624226251,
+  "pack_seconds": 373.2504634857178,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-ramp0.3-0.7-s4117124958-p1": {
+  "dollars": 0.06609643624226251,
+  "pack_seconds": 373.2504634857178,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-ramp0.1-0.9-s4117124958-p1": {
+  "dollars": 0.06609643624226251,
+  "pack_seconds": 373.2504634857178,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-base0.3-s1548469598-p1": {
+  "dollars": 0.07202951497336228,
+  "pack_seconds": 406.7549080848694,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-base0.3-s4117124958-p1": {
+  "dollars": 0.07202951497336228,
+  "pack_seconds": 406.7549080848694,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-base0.3-s3031821267-p1": {
+  "dollars": 0.07202951497336228,
+  "pack_seconds": 406.7549080848694,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-base0.3-s132157976-p1": {
+  "dollars": 0.07202951497336228,
+  "pack_seconds": 406.7549080848694,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win3-s1548469598-p1": {
+  "dollars": 0.07178641871114572,
+  "pack_seconds": 405.3821291923523,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win4-s1548469598-p1": {
+  "dollars": 0.07178641871114572,
+  "pack_seconds": 405.3821291923523,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win5-s1548469598-p1": {
+  "dollars": 0.07178641871114572,
+  "pack_seconds": 405.3821291923523,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win6-s1548469598-p1": {
+  "dollars": 0.07178641871114572,
+  "pack_seconds": 405.3821291923523,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win1-s4117124958-p1": {
+  "dollars": 0.06658522554735342,
+  "pack_seconds": 376.0106854438782,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win2-s4117124958-p1": {
+  "dollars": 0.06658522554735342,
+  "pack_seconds": 376.0106854438782,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win3-s4117124958-p1": {
+  "dollars": 0.06658522554735342,
+  "pack_seconds": 376.0106854438782,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win4-s4117124958-p1": {
+  "dollars": 0.06658522554735342,
+  "pack_seconds": 376.0106854438782,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win9-s4117124958-p1": {
+  "dollars": 0.06502373518298069,
+  "pack_seconds": 367.192857503891,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win0-s3031821267-p1": {
+  "dollars": 0.06502373518298069,
+  "pack_seconds": 367.192857503891,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win1-s3031821267-p1": {
+  "dollars": 0.06502373518298069,
+  "pack_seconds": 367.192857503891,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win2-s3031821267-p1": {
+  "dollars": 0.06502373518298069,
+  "pack_seconds": 367.192857503891,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win7-s3031821267-p1": {
+  "dollars": 0.06480181396007538,
+  "pack_seconds": 365.9396553039551,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win8-s3031821267-p1": {
+  "dollars": 0.06480181396007538,
+  "pack_seconds": 365.9396553039551,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win9-s3031821267-p1": {
+  "dollars": 0.06480181396007538,
+  "pack_seconds": 365.9396553039551,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win0-s132157976-p1": {
+  "dollars": 0.06480181396007538,
+  "pack_seconds": 365.9396553039551,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win5-s132157976-p1": {
+  "dollars": 0.07197908990581829,
+  "pack_seconds": 406.47015476226807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win6-s132157976-p1": {
+  "dollars": 0.07197908990581829,
+  "pack_seconds": 406.47015476226807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win7-s132157976-p1": {
+  "dollars": 0.07197908990581829,
+  "pack_seconds": 406.47015476226807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win8-s132157976-p1": {
+  "dollars": 0.07197908990581829,
+  "pack_seconds": 406.47015476226807,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win3-s1821027904-p1": {
+  "dollars": 0.0719801278412342,
+  "pack_seconds": 406.4760160446167,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win4-s1821027904-p1": {
+  "dollars": 0.0719801278412342,
+  "pack_seconds": 406.4760160446167,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win5-s1821027904-p1": {
+  "dollars": 0.0719801278412342,
+  "pack_seconds": 406.4760160446167,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "cifar100-t5-lim-th0-win6-s1821027904-p1": {
+  "dollars": 0.0719801278412342,
+  "pack_seconds": 406.4760160446167,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.1-union-s1821027904-p1": {
+  "dollars": 1.058301606128613,
+  "pack_seconds": 1494.0728557109833,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-ramp-s132157976-p1": {
+  "dollars": 0.7301275956928729,
+  "pack_seconds": 1030.7683703899384,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-union-s132157976-p1": {
+  "dollars": 0.7293292983869711,
+  "pack_seconds": 1029.6413624286652,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-union-s1821027904-p1": {
+  "dollars": 0.7291695816417535,
+  "pack_seconds": 1029.4158799648285,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.7317898105879624,
+  "pack_seconds": 1033.1150267124176,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-fixed0.8-s1548469598-p1": {
+  "dollars": 0.7329585336347421,
+  "pack_seconds": 1034.7649886608124,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.7321503735780716,
+  "pack_seconds": 1033.624056816101,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-fixed0.8-s4117124958-p1": {
+  "dollars": 0.7317331711649894,
+  "pack_seconds": 1033.0350651741028,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-ramp-s1821027904-p1": {
+  "dollars": 0.7291216518580913,
+  "pack_seconds": 1029.3482143878937,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0-fixed0.6-s1548469598-p1": {
+  "dollars": 0.7339261910617351,
+  "pack_seconds": 1036.131093263626,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-B"
+ },
+ "tiny-t10-lim-th0.1-union-s3031821267-p1": {
+  "dollars": 0.9524911734660466,
+  "pack_seconds": 1344.6934213638306,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-smart-s132157976-p1": {
+  "dollars": 0.9691097002824147,
+  "pack_seconds": 1368.1548709869385,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-smart-s1821027904-p1": {
+  "dollars": 1.0381001730362573,
+  "pack_seconds": 1465.5531854629517,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-ramp-s1821027904-p1": {
+  "dollars": 1.0575802016655602,
+  "pack_seconds": 1493.0544023513794,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-union-s1548469598-p1": {
+  "dollars": 1.0421500131189823,
+  "pack_seconds": 1471.2706067562103,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-smart-s4117124958-p1": {
+  "dollars": 1.0590731928944588,
+  "pack_seconds": 1495.16215467453,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-smart-s3031821267-p1": {
+  "dollars": 1.055492328375578,
+  "pack_seconds": 1490.1068165302277,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-ramp-s3031821267-p1": {
+  "dollars": 1.0560623170435428,
+  "pack_seconds": 1490.9115064144135,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-ramp-s132157976-p1": {
+  "dollars": 1.0551846278111139,
+  "pack_seconds": 1489.6724157333374,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.1-union-s132157976-p1": {
+  "dollars": 0.9691497560441493,
+  "pack_seconds": 1368.2114202976227,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-unl-th0-ramp-s4117124958-p1": {
+  "dollars": 0.06803140117724736,
+  "pack_seconds": 384.17732429504395,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-unl-th0-union-s4117124958-p1": {
+  "dollars": 0.06803140117724736,
+  "pack_seconds": 384.17732429504395,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-unl-th0-smart-s3031821267-p1": {
+  "dollars": 0.06803140117724736,
+  "pack_seconds": 384.17732429504395,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-unl-th0-ramp-s3031821267-p1": {
+  "dollars": 0.06803140117724736,
+  "pack_seconds": 384.17732429504395,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.06544092328349749,
+  "pack_seconds": 369.54874324798584,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-smart-s4117124958-p1": {
+  "dollars": 0.06544092328349749,
+  "pack_seconds": 369.54874324798584,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-ramp-s3031821267-p1": {
+  "dollars": 0.06544092328349749,
+  "pack_seconds": 369.54874324798584,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.06544092328349749,
+  "pack_seconds": 369.54874324798584,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k500-th0-ramp-s4117124958-p1": {
+  "dollars": 0.06756110645085572,
+  "pack_seconds": 381.5215423107147,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k500-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.06756110645085572,
+  "pack_seconds": 381.5215423107147,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k500-th0-smart-s4117124958-p1": {
+  "dollars": 0.06756110645085572,
+  "pack_seconds": 381.5215423107147,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k500-th0-ramp-s3031821267-p1": {
+  "dollars": 0.06756110645085572,
+  "pack_seconds": 381.5215423107147,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-smart-s1548469598-p1": {
+  "dollars": 0.06841225583851337,
+  "pack_seconds": 386.32803297042847,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-ramp-s4117124958-p1": {
+  "dollars": 0.06841225583851337,
+  "pack_seconds": 386.32803297042847,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.06841225583851337,
+  "pack_seconds": 386.32803297042847,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-smart-s4117124958-p1": {
+  "dollars": 0.06841225583851337,
+  "pack_seconds": 386.32803297042847,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-ramp-s1548469598-p1": {
+  "dollars": 0.07241756530851125,
+  "pack_seconds": 408.9462511539459,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.07241756530851125,
+  "pack_seconds": 408.9462511539459,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-smart-s1548469598-p1": {
+  "dollars": 0.07241756530851125,
+  "pack_seconds": 408.9462511539459,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-ramp-s4117124958-p1": {
+  "dollars": 0.07241756530851125,
+  "pack_seconds": 408.9462511539459,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-smart-s3031821267-p1": {
+  "dollars": 0.06678313868741194,
+  "pack_seconds": 377.12831258773804,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-ramp-s1548469598-p1": {
+  "dollars": 0.06678313868741194,
+  "pack_seconds": 377.12831258773804,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.06678313868741194,
+  "pack_seconds": 377.12831258773804,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-smart-s1548469598-p1": {
+  "dollars": 0.06678313868741194,
+  "pack_seconds": 377.12831258773804,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.06772720664242902,
+  "pack_seconds": 382.45951986312866,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-smart-s3031821267-p1": {
+  "dollars": 0.06772720664242902,
+  "pack_seconds": 382.45951986312866,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-ramp-s1548469598-p1": {
+  "dollars": 0.06772720664242902,
+  "pack_seconds": 382.45951986312866,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.06772720664242902,
+  "pack_seconds": 382.45951986312866,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-ramp-s3031821267-p1": {
+  "dollars": 0.0655269155965911,
+  "pack_seconds": 277.5257601737976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.0655269155965911,
+  "pack_seconds": 277.5257601737976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-smart-s3031821267-p1": {
+  "dollars": 0.0655269155965911,
+  "pack_seconds": 277.5257601737976,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-unl-th0-union-s3031821267-p1": {
+  "dollars": 0.06774049959580103,
+  "pack_seconds": 95.6336464881897,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-ramp-s1548469598-p1": {
+  "dollars": 0.0715594368353486,
+  "pack_seconds": 404.10034918785095,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.0715594368353486,
+  "pack_seconds": 404.10034918785095,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-smart-s1548469598-p1": {
+  "dollars": 0.0715594368353486,
+  "pack_seconds": 404.10034918785095,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k200-th0-ramp-s4117124958-p1": {
+  "dollars": 0.0715594368353486,
+  "pack_seconds": 404.10034918785095,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-ramp-s3031821267-p1": {
+  "dollars": 0.0717062736650308,
+  "pack_seconds": 303.69715905189514,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.0717062736650308,
+  "pack_seconds": 303.69715905189514,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar100-t5-k5120-th0-smart-s3031821267-p1": {
+  "dollars": 0.0717062736650308,
+  "pack_seconds": 303.69715905189514,
+  "pack_runs": 3,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.07230257055908441,
+  "pack_seconds": 408.2968690395355,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-smart-s4117124958-p1": {
+  "dollars": 0.07230257055908441,
+  "pack_seconds": 408.2968690395355,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-ramp-s3031821267-p1": {
+  "dollars": 0.07230257055908441,
+  "pack_seconds": 408.2968690395355,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k200-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.07230257055908441,
+  "pack_seconds": 408.2968690395355,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-ramp-s4117124958-p1": {
+  "dollars": 0.07173726399987936,
+  "pack_seconds": 405.10454964637756,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.07173726399987936,
+  "pack_seconds": 405.10454964637756,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-smart-s4117124958-p1": {
+  "dollars": 0.07173726399987936,
+  "pack_seconds": 405.10454964637756,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k500-th0-ramp-s3031821267-p1": {
+  "dollars": 0.07173726399987936,
+  "pack_seconds": 405.10454964637756,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-smart-s1548469598-p1": {
+  "dollars": 0.0681075920710961,
+  "pack_seconds": 384.60757875442505,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-ramp-s4117124958-p1": {
+  "dollars": 0.0681075920710961,
+  "pack_seconds": 384.60757875442505,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.0681075920710961,
+  "pack_seconds": 384.60757875442505,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "cifar10-t5-k5120-th0-smart-s4117124958-p1": {
+  "dollars": 0.0681075920710961,
+  "pack_seconds": 384.60757875442505,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-D"
+ },
+ "tiny-t10-lim-th0.2-union-s132157976-p1": {
+  "dollars": 1.3494928073585033,
+  "pack_seconds": 1905.1663162708282,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.2-smart-s1821027904-p1": {
+  "dollars": 1.3426415206491946,
+  "pack_seconds": 1895.4939115047455,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.2-smart-s132157976-p1": {
+  "dollars": 1.2827796743412812,
+  "pack_seconds": 1810.9830696582794,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.2-ramp-s132157976-p1": {
+  "dollars": 1.252117187420527,
+  "pack_seconds": 1767.6948528289795,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.2-ramp-s1821027904-p1": {
+  "dollars": 1.254229723751545,
+  "pack_seconds": 1770.6772570610046,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.2-union-s1821027904-p1": {
+  "dollars": 1.2544277471701304,
+  "pack_seconds": 1770.9568195343018,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.1-smart-s1548469598-p1": {
+  "dollars": 0.9636995781163373,
+  "pack_seconds": 1360.5170514583588,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.1-ramp-s1548469598-p1": {
+  "dollars": 0.9542985458076,
+  "pack_seconds": 1347.2450058460236,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.1-ramp-s4117124958-p1": {
+  "dollars": 1.056137378891309,
+  "pack_seconds": 1491.0174760818481,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "tiny-t10-lim-th0.1-union-s4117124958-p1": {
+  "dollars": 0.9531603388388951,
+  "pack_seconds": 1345.6381254196167,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-fixed0.5-s4117124958-p1": {
+  "dollars": 0.06935112318148215,
+  "pack_seconds": 391.62987208366394,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-smart-s4117124958-p1": {
+  "dollars": 0.06935112318148215,
+  "pack_seconds": 391.62987208366394,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-ramp-s3031821267-p1": {
+  "dollars": 0.06935112318148215,
+  "pack_seconds": 391.62987208366394,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.06935112318148215,
+  "pack_seconds": 391.62987208366394,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-ramp-s1548469598-p1": {
+  "dollars": 0.06879729196429252,
+  "pack_seconds": 388.5023546218872,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.06879729196429252,
+  "pack_seconds": 388.5023546218872,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-smart-s1548469598-p1": {
+  "dollars": 0.06879729196429252,
+  "pack_seconds": 388.5023546218872,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-ramp-s4117124958-p1": {
+  "dollars": 0.06879729196429252,
+  "pack_seconds": 388.5023546218872,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t20-lim-th0-smart-s3031821267-p1": {
+  "dollars": 0.06772949487964312,
+  "pack_seconds": 95.6181104183197,
+  "pack_runs": 1,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-unl-th0-smart-s1548469598-p1": {
+  "dollars": 0.07039261039346456,
+  "pack_seconds": 397.51121163368225,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-unl-th0-ramp-s1548469598-p1": {
+  "dollars": 0.07039261039346456,
+  "pack_seconds": 397.51121163368225,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-unl-th0-union-s1548469598-p1": {
+  "dollars": 0.07039261039346456,
+  "pack_seconds": 397.51121163368225,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-unl-th0-smart-s4117124958-p1": {
+  "dollars": 0.07039261039346456,
+  "pack_seconds": 397.51121163368225,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-k500-th0-fixed0.5-s3031821267-p1": {
+  "dollars": 0.06880894192804893,
+  "pack_seconds": 388.5681426525116,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-k500-th0-smart-s3031821267-p1": {
+  "dollars": 0.06880894192804893,
+  "pack_seconds": 388.5681426525116,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-k5120-th0-ramp-s1548469598-p1": {
+  "dollars": 0.06880894192804893,
+  "pack_seconds": 388.5681426525116,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ },
+ "cifar100-t5-k5120-th0-fixed0.5-s1548469598-p1": {
+  "dollars": 0.06880894192804893,
+  "pack_seconds": 388.5681426525116,
+  "pack_runs": 4,
+  "gpu": "A100-40GB",
+  "workspace": "workspace-C"
+ }
+}

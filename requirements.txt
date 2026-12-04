@@ -1,0 +1,11 @@
+# Analysis, figures and theory checks
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# Training (src/scale, src/mlp); the runs at scale used torch 2.5.1 and torchvision 0.20.1
+torch>=2.5
+torchvision>=0.20
+pillow>=10
+# Optional: Modal launchers (src/scale/modal_app.py, modal_s4.py)
+# modal
+# pyarrow

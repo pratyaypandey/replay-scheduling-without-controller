@@ -1,0 +1,43 @@
+checks {'prox_qp_minus_reference_objective_max': 1.4820368534940478e-10, 'rho0_ce_equals_open_loop/reachable/beta0.0': [4.84218386777869e-14, 1.4975453837830097e-10], 'rho0_ce_equals_open_loop/reachable/beta0.9': [2.849296665064421e-14, 1.1802731761065948e-12], 'rho0_ce_equals_open_loop/box_binds/beta0.0': [0.5723209641405957, 0.5723209641405956], 'rho0_ce_equals_open_loop/box_binds/beta0.9': [0.5393999103219357, 0.5393999103411791], 'k1_bound_vs_closed_form': [np.float64(0.00010695828263736828), 0.00010695828263736835]}
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "<repo>/section4/q4_feedback.py", line 246, in one_setting
+    assert maxgap <= 0.01 * N and fw <= 0.01 * N, (maxgap, fw, N)                     # every CE re-solve within 1% of N of optimal
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (1.9323467324408123e-07, 0.0, np.float64(8.297520301901424e-06))
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>/section4/q4_feedback.py", line 320, in <module>
+    main(sys.argv[1], w)
+  File "<repo>/section4/q4_feedback.py", line 308, in main
+    rows = list(ex.map(one_setting, grid))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.11/3.11.11/Frameworks/Python.framework/Versions/3.11/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError: (1.9323467324408123e-07, 0.0, np.float64(8.297520301901424e-06))
+
+[exited with code 1]

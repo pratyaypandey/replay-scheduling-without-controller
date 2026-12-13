@@ -1,0 +1,13 @@
+{
+  "total_training_runs": 1544,
+  "evaluation_runs": 1532,
+  "single_seed_pilots": 12,
+  "per_suite": {
+    "reproduction": 105,
+    "resnet_core": 665,
+    "modern_scale": 474,
+    "mechanism": 89,
+    "sensitivity": 211
+  },
+  "hessian_probes": 50
+}

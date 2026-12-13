@@ -1,0 +1,1 @@
+{"run_id": "m1b-tiny_zr_seen-union-s1548469598", "cell": "tiny_zr_seen", "arm": "union", "benchmark": "tiny", "tasks": 10, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "pretrained": false, "zero_init_residual": true, "pipeline": {"precision": "bf16", "loss_mask": "seen"}}

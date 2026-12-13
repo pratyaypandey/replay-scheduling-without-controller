@@ -1,0 +1,24 @@
+{
+ "run_id": "m3-derpp-c100-ramp_02_08-s523645013",
+ "cell": "derpp-c100",
+ "arm": "ramp_02_08",
+ "benchmark": "cifar100",
+ "tasks": 5,
+ "seed": 523645013,
+ "theta": 0.0,
+ "memory": {
+  "kind": "fraction",
+  "delta": 0.1
+ },
+ "schedule": {
+  "kind": "linear",
+  "lo": 0.2,
+  "hi": 0.8
+ },
+ "cl_method": "derpp",
+ "der_alpha": 0.1,
+ "init": "kaiming_normal",
+ "pipeline": {
+  "loss_mask": "seen"
+ }
+}

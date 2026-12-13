@@ -1,0 +1,1 @@
+{"run_id": "m1b-c100_k_zr_seen-smart-s3031821267", "cell": "c100_k_zr_seen", "arm": "smart", "benchmark": "cifar100", "tasks": 5, "seed": 3031821267, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 2.0, "gamma": 1.0, "z": 50}, "init": "kaiming_normal", "zero_init_residual": true, "pipeline": {"loss_mask": "seen"}}

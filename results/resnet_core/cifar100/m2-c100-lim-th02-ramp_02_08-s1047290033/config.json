@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-lim-th02-ramp_02_08-s1047290033", "cell": "c100-lim-th02", "arm": "ramp_02_08", "benchmark": "cifar100", "tasks": 5, "seed": 1047290033, "theta": 0.2, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

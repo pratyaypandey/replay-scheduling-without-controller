@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-unl-base-union-s104729001", "cell": "c100-unl-base", "arm": "union", "benchmark": "cifar100", "tasks": 5, "seed": 104729001, "theta": 0.0, "memory": {"kind": "all"}, "schedule": {"kind": "union"}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-lim-th02-union-s209458003", "cell": "c100-lim-th02", "arm": "union", "benchmark": "cifar100", "tasks": 5, "seed": 209458003, "theta": 0.2, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

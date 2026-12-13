@@ -1,0 +1,11 @@
+{
+  "cifar100": {
+    "init": "kaiming_normal",
+    "pipeline": {"loss_mask": "seen"}
+  },
+  "tiny": {
+    "pretrained": false,
+    "zero_init_residual": true,
+    "pipeline": {"precision": "bf16", "loss_mask": "seen"}
+  }
+}

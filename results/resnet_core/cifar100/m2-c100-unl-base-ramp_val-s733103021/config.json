@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-unl-base-ramp_val-s733103021", "cell": "c100-unl-base", "arm": "ramp_val", "benchmark": "cifar100", "tasks": 5, "seed": 733103021, "theta": 0.0, "memory": {"kind": "all"}, "schedule": {"kind": "matched_ramp", "mean": 0.5, "span": 0.5}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

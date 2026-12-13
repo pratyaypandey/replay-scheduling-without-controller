@@ -1,0 +1,1 @@
+{"run_id": "m1b-tiny_zr_seen-ramp-s1548469598", "cell": "tiny_zr_seen", "arm": "ramp", "benchmark": "tiny", "tasks": 10, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "pretrained": false, "zero_init_residual": true, "pipeline": {"precision": "bf16", "loss_mask": "seen"}}

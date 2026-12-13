@@ -1,0 +1,1 @@
+{"run_id": "m5-lr-step-base0.3-s418916011", "cell": "m5-lr-step", "arm": "base0.3", "benchmark": "cifar100", "tasks": 5, "seed": 418916011, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "fixed", "ratio": 0.3}, "lr_sched": {"kind": "step", "steps": [0.5, 0.75], "gamma": 0.1}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

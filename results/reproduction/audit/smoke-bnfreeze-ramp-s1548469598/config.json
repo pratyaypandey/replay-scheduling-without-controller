@@ -1,0 +1,1 @@
+{"run_id": "smoke-bnfreeze-ramp-s1548469598", "cell": "smoke_bnfreeze", "arm": "ramp", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "init": "kaiming_normal", "freeze_bn_last_window": true}

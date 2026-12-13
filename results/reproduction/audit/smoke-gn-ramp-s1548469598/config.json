@@ -1,0 +1,1 @@
+{"run_id": "smoke-gn-ramp-s1548469598", "cell": "smoke_gn", "arm": "ramp", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "init": "kaiming_normal", "norm": "gn"}

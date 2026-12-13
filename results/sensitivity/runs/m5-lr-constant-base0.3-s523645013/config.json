@@ -1,0 +1,1 @@
+{"run_id": "m5-lr-constant-base0.3-s523645013", "cell": "m5-lr-constant", "arm": "base0.3", "benchmark": "cifar100", "tasks": 5, "seed": 523645013, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "fixed", "ratio": 0.3}, "lr_sched": {"kind": "constant"}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

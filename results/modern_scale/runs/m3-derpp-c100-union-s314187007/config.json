@@ -1,0 +1,22 @@
+{
+ "run_id": "m3-derpp-c100-union-s314187007",
+ "cell": "derpp-c100",
+ "arm": "union",
+ "benchmark": "cifar100",
+ "tasks": 5,
+ "seed": 314187007,
+ "theta": 0.0,
+ "memory": {
+  "kind": "fraction",
+  "delta": 0.1
+ },
+ "schedule": {
+  "kind": "union"
+ },
+ "cl_method": "derpp",
+ "der_alpha": 0.1,
+ "init": "kaiming_normal",
+ "pipeline": {
+  "loss_mask": "seen"
+ }
+}

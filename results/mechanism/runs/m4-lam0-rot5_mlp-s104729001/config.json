@@ -1,0 +1,1 @@
+{"run_id": "m4-lam0-rot5_mlp-s104729001", "cell": "m4_lam0_rot5_mlp", "arm": "lam0", "benchmark": "rmnist", "tasks": 5, "seed": 104729001, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.02}, "schedule": {"kind": "fixed", "ratio": 0.0}, "stop_after_task": 2, "save": {"points": [[1, 1.0]], "dir": "/root/data/ckpt/m4-lam0-rot5_mlp-s104729001"}}

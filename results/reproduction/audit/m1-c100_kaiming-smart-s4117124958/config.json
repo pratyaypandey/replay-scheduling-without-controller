@@ -1,0 +1,1 @@
+{"run_id": "m1-c100_kaiming-smart-s4117124958", "cell": "c100_kaiming", "arm": "smart", "benchmark": "cifar100", "tasks": 5, "seed": 4117124958, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 2.0, "gamma": 1.0, "z": 50}, "log_every": null, "init": "kaiming_normal"}

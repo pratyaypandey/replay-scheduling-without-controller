@@ -1,0 +1,1 @@
+{"run_id": "m5-lr-constant-ramp_02_08-s104729001", "cell": "m5-lr-constant", "arm": "ramp_02_08", "benchmark": "cifar100", "tasks": 5, "seed": 104729001, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "lr_sched": {"kind": "constant"}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

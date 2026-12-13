@@ -1,0 +1,1 @@
+{"run_id": "smoke-derpp-smart-s1548469598", "cell": "smoke_derpp", "arm": "smart", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 2.0, "gamma": 1.0, "z": 50}, "init": "kaiming_normal", "cl_method": "derpp", "der_alpha": 0.5}

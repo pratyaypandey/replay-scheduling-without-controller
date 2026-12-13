@@ -1,0 +1,1 @@
+{"run_id": "m2-tiny-lim-th02-ramp_02_08-s209458003", "cell": "tiny-lim-th02", "arm": "ramp_02_08", "benchmark": "tiny", "tasks": 10, "seed": 209458003, "theta": 0.2, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "pretrained": false, "zero_init_residual": true, "pipeline": {"precision": "bf16", "loss_mask": "seen"}}

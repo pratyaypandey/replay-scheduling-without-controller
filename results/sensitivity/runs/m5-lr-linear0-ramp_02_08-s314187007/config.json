@@ -1,0 +1,1 @@
+{"run_id": "m5-lr-linear0-ramp_02_08-s314187007", "cell": "m5-lr-linear0", "arm": "ramp_02_08", "benchmark": "cifar100", "tasks": 5, "seed": 314187007, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "lr_sched": {"kind": "linear", "min": 1e-05}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

@@ -1,0 +1,1 @@
+{"run_id": "m5-lr-linear0-fixed0.5-s314187007", "cell": "m5-lr-linear0", "arm": "fixed0.5", "benchmark": "cifar100", "tasks": 5, "seed": 314187007, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "fixed", "ratio": 0.5}, "lr_sched": {"kind": "linear", "min": 1e-05}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

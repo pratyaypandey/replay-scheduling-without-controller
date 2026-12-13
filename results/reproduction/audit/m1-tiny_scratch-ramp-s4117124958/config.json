@@ -1,0 +1,1 @@
+{"run_id": "m1-tiny_scratch-ramp-s4117124958", "cell": "tiny_scratch", "arm": "ramp", "benchmark": "tiny", "tasks": 10, "seed": 4117124958, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "pretrained": false, "lr": 0.1}

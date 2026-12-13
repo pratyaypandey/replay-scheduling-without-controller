@@ -1,0 +1,1 @@
+{"run_id": "m1-tiny_pre_lr01-union-s1548469598", "cell": "tiny_pre_lr01", "arm": "union", "benchmark": "tiny", "tasks": 10, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "pretrained": true, "lr": 0.1}

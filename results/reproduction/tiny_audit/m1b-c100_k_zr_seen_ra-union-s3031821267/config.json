@@ -1,0 +1,1 @@
+{"run_id": "m1b-c100_k_zr_seen_ra-union-s3031821267", "cell": "c100_k_zr_seen_ra", "arm": "union", "benchmark": "cifar100", "tasks": 5, "seed": 3031821267, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "init": "kaiming_normal", "zero_init_residual": true, "pipeline": {"loss_mask": "seen", "aug": "randaug"}}

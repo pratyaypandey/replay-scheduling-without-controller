@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-lim-base-rc_win2-s942561031", "cell": "c100-lim-base", "arm": "rc_win2", "benchmark": "cifar100", "tasks": 5, "seed": 942561031, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "window", "base": 0.3, "bump": 0.3, "window": 2, "windows": 10}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

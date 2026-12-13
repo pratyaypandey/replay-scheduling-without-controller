@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-t20-lim-smart-s628374019", "cell": "c100-t20-lim", "arm": "smart", "benchmark": "cifar100", "tasks": 20, "seed": 628374019, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 2.0, "gamma": 1.0, "z": 50}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

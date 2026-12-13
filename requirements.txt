@@ -1,0 +1,11 @@
+# Analysis, CSV/JSON export, figure generation, and theory verification (Python >= 3.10)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# Training, datasets, and pretrained backbones (ResNet, ViT-S/16, ConvNeXt-Tiny)
+torch>=2.5
+torchvision>=0.20
+timm>=1.0
+datasets>=2.18
+pillow>=10
+pyarrow>=14

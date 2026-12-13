@@ -1,0 +1,1 @@
+{"run_id": "m1-c100_orig-union-s1548469598", "cell": "c100_orig", "arm": "union", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "log_every": 100, "init": "default"}

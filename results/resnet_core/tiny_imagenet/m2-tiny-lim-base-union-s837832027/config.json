@@ -1,0 +1,1 @@
+{"run_id": "m2-tiny-lim-base-union-s837832027", "cell": "tiny-lim-base", "arm": "union", "benchmark": "tiny", "tasks": 10, "seed": 837832027, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "pretrained": false, "zero_init_residual": true, "pipeline": {"precision": "bf16", "loss_mask": "seen"}}

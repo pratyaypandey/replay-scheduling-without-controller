@@ -1,0 +1,1 @@
+{"run_id": "m1-c100_kaiming_nobnwd-ramp-s1548469598", "cell": "c100_kaiming_nobnwd", "arm": "ramp", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "log_every": 100, "init": "kaiming_normal", "pipeline": {"wd_bn_bias": false}}

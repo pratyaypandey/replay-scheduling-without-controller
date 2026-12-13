@@ -1,0 +1,1 @@
+{"run_id": "m3-icarl-c100-union-s314187007", "cell": "icarl-c100", "arm": "union", "benchmark": "cifar100", "tasks": 5, "seed": 314187007, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "union"}, "cl_method": "icarl", "kd_weight": 1.0, "kd_temp": 2.0, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

@@ -1,0 +1,1 @@
+{"run_id": "m1-tiny_pre_lr001-smart-s1548469598", "cell": "tiny_pre_lr001", "arm": "smart", "benchmark": "tiny", "tasks": 10, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 2.0, "gamma": 1.0, "z": 50}, "pretrained": true, "lr": 0.01}

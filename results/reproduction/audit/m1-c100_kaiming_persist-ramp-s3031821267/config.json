@@ -1,0 +1,1 @@
+{"run_id": "m1-c100_kaiming_persist-ramp-s3031821267", "cell": "c100_kaiming_persist", "arm": "ramp", "benchmark": "cifar100", "tasks": 5, "seed": 3031821267, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "linear", "lo": 0.2, "hi": 0.8}, "log_every": null, "init": "kaiming_normal", "persist_opt": true}

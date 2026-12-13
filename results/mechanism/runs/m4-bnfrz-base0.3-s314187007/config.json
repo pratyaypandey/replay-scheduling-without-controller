@@ -1,0 +1,1 @@
+{"run_id": "m4-bnfrz-base0.3-s314187007", "cell": "m4_bnfrz_rc", "arm": "rc_base0.3", "benchmark": "cifar100", "tasks": 5, "seed": 314187007, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "fixed", "ratio": 0.3}, "freeze_bn_last_window": true, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}

@@ -1,0 +1,1 @@
+{"run_id": "smoke-lossratio-s1548469598", "cell": "smoke_lossratio", "arm": "loss_ratio", "benchmark": "cifar100", "tasks": 5, "seed": 1548469598, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "loss_ratio", "tau": 0.2, "z": 50, "alpha": 0.3, "power": 1.0}, "init": "kaiming_normal"}

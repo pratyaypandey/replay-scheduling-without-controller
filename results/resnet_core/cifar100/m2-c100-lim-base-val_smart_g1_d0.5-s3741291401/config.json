@@ -1,0 +1,1 @@
+{"run_id": "m2-c100-lim-base-val_smart_g1_d0.5-s3741291401", "cell": "c100-lim-base", "arm": "val_smart_g1_d0.5", "benchmark": "cifar100", "tasks": 5, "seed": 3741291401, "theta": 0.0, "memory": {"kind": "fraction", "delta": 0.1}, "schedule": {"kind": "smart", "tau": 0.2, "drho": 0.5, "gamma": 1.0, "z": 50}, "init": "kaiming_normal", "pipeline": {"loss_mask": "seen"}}
